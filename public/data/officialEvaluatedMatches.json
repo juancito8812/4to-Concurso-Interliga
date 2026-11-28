@@ -21283,5 +21283,378 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e18",
+    "espn_id": "401882796",
+    "home_team": "Real Betis",
+    "away_team": "Rayo Vallecano",
+    "match_date": "2026-11-28T13:00Z",
+    "league": "LaLiga",
+    "result_home": 0,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Jorge de Frutos",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e1f",
+    "espn_id": "401882790",
+    "home_team": "Málaga",
+    "away_team": "Athletic Bilbao",
+    "match_date": "2026-11-28T15:15Z",
+    "league": "LaLiga",
+    "result_home": 3,
+    "result_away": 4,
+    "scorers": [
+      {
+        "player_name": "Oihan Sancet",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Álex Berenguer",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Jens Cajuste",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Nico Williams",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Hugo Rincón",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Adrián Niño",
+        "goals": 2,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e17",
+    "espn_id": "401882793",
+    "home_team": "Elche",
+    "away_team": "Atlético Madrid",
+    "match_date": "2026-11-28T17:30Z",
+    "league": "LaLiga",
+    "result_home": 2,
+    "result_away": 3,
+    "scorers": [
+      {
+        "player_name": "Alejandro Grimaldo",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Lee Kang-In",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Martim Neto",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Julián Álvarez",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Buba Sangaré",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e0c",
+    "espn_id": "401879227",
+    "home_team": "Leeds United",
+    "away_team": "Coventry City",
+    "match_date": "2026-11-28T15:00Z",
+    "league": "Premier League",
+    "result_home": 3,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Dominic Calvert-Lewin",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Sean Longstaff",
+        "goals": 2,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e0f",
+    "espn_id": "401879226",
+    "home_team": "Manchester United",
+    "away_team": "Brentford",
+    "match_date": "2026-11-28T15:00Z",
+    "league": "Premier League",
+    "result_home": 0,
+    "result_away": 4,
+    "scorers": [
+      {
+        "player_name": "Callum Wilson",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Kristoffer Ajer",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Kevin Schade",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e0d",
+    "espn_id": "401878752",
+    "home_team": "Ipswich Town",
+    "away_team": "Aston Villa",
+    "match_date": "2026-11-28T17:30Z",
+    "league": "Premier League",
+    "result_home": 2,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Alysson",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Emersonn",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "João Gomes",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Leif Davis",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-0000000885b1",
+    "espn_id": "401875081",
+    "home_team": "Frosinone",
+    "away_team": "Parma",
+    "match_date": "2026-11-28T14:00Z",
+    "league": "Serie A",
+    "result_home": 3,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Tomas Bobcek",
+        "goals": 3,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-0000000885b2",
+    "espn_id": "401874826",
+    "home_team": "Torino",
+    "away_team": "Lazio",
+    "match_date": "2026-11-28T17:00Z",
+    "league": "Serie A",
+    "result_home": 1,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Oliver Provstgaard",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Gustav Isaksen",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Ché Adams",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-00000008a26a",
+    "espn_id": "401884721",
+    "home_team": "Köln",
+    "away_team": "SV 07 Elversberg",
+    "match_date": "2026-11-28T14:30Z",
+    "league": "Bundesliga",
+    "result_home": 5,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Marius Bulter",
+        "goals": 3,
+        "team": "home"
+      },
+      {
+        "player_name": "Said El Mala",
+        "goals": 2,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-00000008a272",
+    "espn_id": "401884722",
+    "home_team": "Hamburger SV",
+    "away_team": "Bayern Munich",
+    "match_date": "2026-11-28T14:30Z",
+    "league": "Bundesliga",
+    "result_home": 0,
+    "result_away": 0,
+    "scorers": [],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-00000008a26b",
+    "espn_id": "401884723",
+    "home_team": "Mainz",
+    "away_team": "Union Berlin",
+    "match_date": "2026-11-28T14:30Z",
+    "league": "Bundesliga",
+    "result_home": 2,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Janik Haberer",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Phillip Tietz",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Anthony Caci",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-00000008a26c",
+    "espn_id": "401884719",
+    "home_team": "SC Paderborn 07",
+    "away_team": "Schalke 04",
+    "match_date": "2026-11-28T14:30Z",
+    "league": "Bundesliga",
+    "result_home": 8,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Jano Horst",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Stefano Marino",
+        "goals": 3,
+        "team": "home"
+      },
+      {
+        "player_name": "Steffen Tigges",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Adil Aouchiche",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Deniz Zeitler",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Gabriel Vidovic",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Felix Götze",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-00000008a26e",
+    "espn_id": "401884726",
+    "home_team": "Stuttgart",
+    "away_team": "Eintracht Frankfurt",
+    "match_date": "2026-11-28T17:30Z",
+    "league": "Bundesliga",
+    "result_home": 2,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Grischa Prömel",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Ansgar Knauff",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Luca Jaquez",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Younes Ebnoutalib",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
   }
 ]
