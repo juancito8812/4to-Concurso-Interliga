@@ -21656,5 +21656,61 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e1a",
+    "espn_id": "401882789",
+    "home_team": "Real Madrid",
+    "away_team": "Alavés",
+    "match_date": "2026-11-28T20:00Z",
+    "league": "LaLiga",
+    "result_home": 1,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Toni Martínez",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Ángel Pérez",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Kylian Mbappé",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-0000000885b6",
+    "espn_id": "401874977",
+    "home_team": "Inter Milan",
+    "away_team": "Genoa",
+    "match_date": "2026-11-28T19:45Z",
+    "league": "Serie A",
+    "result_home": 4,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Lautaro Martínez",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Marcus Thuram",
+        "goals": 2,
+        "team": "home"
+      },
+      {
+        "player_name": "Petar Sucic",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
   }
 ]
