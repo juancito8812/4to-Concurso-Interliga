@@ -21712,5 +21712,310 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e19",
+    "espn_id": "401882787",
+    "home_team": "Valencia",
+    "away_team": "Osasuna",
+    "match_date": "2026-11-29T13:00Z",
+    "league": "LaLiga",
+    "result_home": 1,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Rubén García",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Hugo Duro",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e1e",
+    "espn_id": "401882794",
+    "home_team": "Deportivo La Coruña",
+    "away_team": "Barcelona",
+    "match_date": "2026-11-29T15:15Z",
+    "league": "LaLiga",
+    "result_home": 1,
+    "result_away": 5,
+    "scorers": [
+      {
+        "player_name": "Lamine Yamal",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Pierre-Emerick Aubameyang",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Dani Olmo",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Raphinha",
+        "goals": 3,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e10",
+    "espn_id": "401879229",
+    "home_team": "Everton",
+    "away_team": "Liverpool",
+    "match_date": "2026-11-29T12:00Z",
+    "league": "Premier League",
+    "result_home": 1,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Dominik Szoboszlai",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e13",
+    "espn_id": "401879231",
+    "home_team": "Brighton",
+    "away_team": "Newcastle",
+    "match_date": "2026-11-29T14:05Z",
+    "league": "Premier League",
+    "result_home": 0,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Harvey Barnes",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e15",
+    "espn_id": "401879230",
+    "home_team": "Crystal Palace",
+    "away_team": "Hull City",
+    "match_date": "2026-11-29T14:05Z",
+    "league": "Premier League",
+    "result_home": 2,
+    "result_away": 3,
+    "scorers": [
+      {
+        "player_name": "Oliver McBurnie",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Sorba Thomas",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Regan Slater",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Jørgen Strand Larsen",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Adam Wharton",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e11",
+    "espn_id": "401879228",
+    "home_team": "Fulham",
+    "away_team": "Bournemouth",
+    "match_date": "2026-11-29T14:05Z",
+    "league": "Premier League",
+    "result_home": 1,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Marcus Tavernier",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Rodrigo Muniz",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Justin Kluivert",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e14",
+    "espn_id": "401879224",
+    "home_team": "Sunderland",
+    "away_team": "Tottenham",
+    "match_date": "2026-11-29T14:05Z",
+    "league": "Premier League",
+    "result_home": 0,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "James Maddison",
+        "goals": 2,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e0e",
+    "espn_id": "401878753",
+    "home_team": "Arsenal",
+    "away_team": "Manchester City",
+    "match_date": "2026-11-29T16:30Z",
+    "league": "Premier League",
+    "result_home": 2,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Erling Haaland",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Kai Havertz",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Enzo Fernández",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Jurriën Timber",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-0000000885b5",
+    "espn_id": "401875031",
+    "home_team": "Udinese",
+    "away_team": "Fiorentina",
+    "match_date": "2026-11-29T11:30Z",
+    "league": "Serie A",
+    "result_home": 1,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Sandi Lovric",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-0000000885ad",
+    "espn_id": "401874992",
+    "home_team": "Sassuolo",
+    "away_team": "Napoli",
+    "match_date": "2026-11-29T14:00Z",
+    "league": "Serie A",
+    "result_home": 0,
+    "result_away": 0,
+    "scorers": [],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-00000008a271",
+    "espn_id": "401884724",
+    "home_team": "Freiburg",
+    "away_team": "RB Leipzig",
+    "match_date": "2026-11-29T14:30Z",
+    "league": "Bundesliga",
+    "result_home": 2,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Igor Matanovic",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Maximilian Eggestein",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Christopher Nkunku",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Christoph Baumgartner",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-00000008a26f",
+    "espn_id": "401884725",
+    "home_team": "Hoffenheim",
+    "away_team": "Augsburg",
+    "match_date": "2026-11-29T16:30Z",
+    "league": "Bundesliga",
+    "result_home": 0,
+    "result_away": 4,
+    "scorers": [
+      {
+        "player_name": "Yannik Keitel",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Fabian Rieder",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Marius Wolf",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Juma Bah",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
   }
 ]

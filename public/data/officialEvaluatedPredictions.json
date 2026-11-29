@@ -2839,5 +2839,61 @@
     "scorers": [],
     "points": 0,
     "pointsDetails": []
+  },
+  {
+    "id": "0b75bf8d-1b7a-4988-af70-c14eb07b453e",
+    "user_id": "b2ff86ea-a2f0-4fb6-9095-e87fe5ec093b",
+    "display_name": "ARS",
+    "match_id": "00000000-0000-4000-8000-000000088e0e",
+    "home_score": 2,
+    "away_score": 0,
+    "created_at": "2026-11-19T19:56:08.548934+00:00",
+    "scorers": [],
+    "points": 0,
+    "pointsDetails": []
+  },
+  {
+    "id": "94cdbfad-74d7-4b79-9c65-9d548875b8c1",
+    "user_id": "03c4147f-45ed-41ca-a921-9c40b00edc8e",
+    "display_name": "Asere1995",
+    "match_id": "00000000-0000-4000-8000-000000089e1e",
+    "home_score": 1,
+    "away_score": 4,
+    "created_at": "2026-11-25T18:54:56.844572+00:00",
+    "scorers": [
+      {
+        "player_name": "Adama Traoré",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Lamine Yamal",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Raphinha",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Karim Adeyemi",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Dani Olmo",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "points": 7,
+    "pointsDetails": [
+      "Resultado correcto (+3 pts)",
+      "Diferencia de 1 gol (+1 pt)",
+      "Goleador acertado: Lamine Yamal (+1 pt)",
+      "Goleador acertado: Raphinha (+1 pt)",
+      "Goleador acertado: Dani Olmo (+1 pt)"
+    ]
   }
 ]
