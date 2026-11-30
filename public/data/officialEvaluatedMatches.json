@@ -22017,5 +22017,150 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e16",
+    "espn_id": "401882795",
+    "home_team": "Celta Vigo",
+    "away_team": "Villarreal",
+    "match_date": "2026-11-29T17:30Z",
+    "league": "LaLiga",
+    "result_home": 1,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Georges Mikautadze",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Ferran Jutglà",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e1c",
+    "espn_id": "401882788",
+    "home_team": "Real Sociedad",
+    "away_team": "Sevilla",
+    "match_date": "2026-11-29T20:00Z",
+    "league": "LaLiga",
+    "result_home": 2,
+    "result_away": 4,
+    "scorers": [
+      {
+        "player_name": "Felix Correia",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Rubén Vargas",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Luka Sucic",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Youssouf Fofana",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Daniel Díaz",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Isaac Romero",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-0000000885b0",
+    "espn_id": "401874769",
+    "home_team": "Roma",
+    "away_team": "Monza",
+    "match_date": "2026-11-29T17:00Z",
+    "league": "Serie A",
+    "result_home": 4,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Donyell Malen",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Matìas Soulè",
+        "goals": 2,
+        "team": "home"
+      },
+      {
+        "player_name": "Santiago Castro",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-0000000885af",
+    "espn_id": "401874994",
+    "home_team": "Como",
+    "away_team": "Juventus",
+    "match_date": "2026-11-29T19:45Z",
+    "league": "Serie A",
+    "result_home": 3,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Nico Paz",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Tasos Douvikas",
+        "goals": 2,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-00000008a270",
+    "espn_id": "401884727",
+    "home_team": "Borussia Dortmund",
+    "away_team": "Bayer Leverkusen",
+    "match_date": "2026-11-29T18:30Z",
+    "league": "Bundesliga",
+    "result_home": 1,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Felix Nmecha",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Patrik Schick",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Ezequiel Fernández",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
   }
 ]
