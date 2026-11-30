@@ -22162,5 +22162,63 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e1b",
+    "espn_id": "401882792",
+    "home_team": "Espanyol",
+    "away_team": "Getafe",
+    "match_date": "2026-11-30T20:00Z",
+    "league": "LaLiga",
+    "result_home": 0,
+    "result_away": 0,
+    "scorers": [],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-0000000885b4",
+    "espn_id": "401875095",
+    "home_team": "Lecce",
+    "away_team": "Atalanta",
+    "match_date": "2026-11-30T17:30Z",
+    "league": "Serie A",
+    "result_home": 1,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Eljif Elmas",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Nikola Krstovic",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Medon Berisha",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-0000000885ae",
+    "espn_id": "401875019",
+    "home_team": "Cagliari",
+    "away_team": "AC Milan",
+    "match_date": "2026-11-30T19:45Z",
+    "league": "Serie A",
+    "result_home": 0,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Adrien Rabiot",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
   }
 ]
