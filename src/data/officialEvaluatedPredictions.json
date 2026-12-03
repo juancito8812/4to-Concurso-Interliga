@@ -2895,5 +2895,37 @@
       "Goleador acertado: Raphinha (+1 pt)",
       "Goleador acertado: Dani Olmo (+1 pt)"
     ]
+  },
+  {
+    "id": "5bbb2ed4-34ee-42b3-b5b1-025e9ea3bcee",
+    "user_id": "266b309a-4eb0-474a-85db-aca42e055913",
+    "display_name": "JR_DT",
+    "match_id": "00000000-0000-4000-8000-000000088e1e",
+    "home_score": 3,
+    "away_score": 2,
+    "created_at": "2026-11-29T12:47:35.134604+00:00",
+    "scorers": [
+      {
+        "player_name": "Marcus Rashford",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "points": 3,
+    "pointsDetails": [
+      "Resultado correcto (+3 pts)"
+    ]
+  },
+  {
+    "id": "a6ca31b7-6c78-4a32-9ba3-5b6616b15be0",
+    "user_id": "b2ff86ea-a2f0-4fb6-9095-e87fe5ec093b",
+    "display_name": "ARS",
+    "match_id": "00000000-0000-4000-8000-000000088e1b",
+    "home_score": 0,
+    "away_score": 2,
+    "created_at": "2026-12-02T01:12:27.731698+00:00",
+    "scorers": [],
+    "points": 0,
+    "pointsDetails": []
   }
 ]
