@@ -23468,5 +23468,209 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e16",
+    "espn_id": "401878749",
+    "home_team": "Tottenham",
+    "away_team": "Fulham",
+    "match_date": "2026-12-03T20:00Z",
+    "league": "Premier League",
+    "result_home": 1,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Rodrigo Muniz",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Lucas Bergvall",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4b1c5",
+    "espn_id": "401912261",
+    "home_team": "Juventus",
+    "away_team": "Sassuolo",
+    "match_date": "2026-12-03T20:00Z",
+    "league": "Copa Italia",
+    "result_home": 2,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Douglas Luiz",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Randal Kolo Muani",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f51019",
+    "espn_id": "401936409",
+    "home_team": "Atlético Paso",
+    "away_team": "Sevilla",
+    "match_date": "2026-12-03T18:00Z",
+    "league": "Copa del Rey",
+    "result_home": 1,
+    "result_away": 8,
+    "scorers": [
+      {
+        "player_name": "Manu Bueno",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Isaac Romero",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Robbie Ure",
+        "goals": 3,
+        "team": "away"
+      },
+      {
+        "player_name": "Matías Pezzolesi",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Chidera Ejuke",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Peque",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Tamiou Miguel Kpebane",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f51024",
+    "espn_id": "401936420",
+    "home_team": "Real Ávila",
+    "away_team": "Getafe",
+    "match_date": "2026-12-03T18:00Z",
+    "league": "Copa del Rey",
+    "result_home": 1,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Mouhamed Ndiaye Sarr",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f51022",
+    "espn_id": "401936418",
+    "home_team": "Amorebieta",
+    "away_team": "Osasuna",
+    "match_date": "2026-12-03T20:00Z",
+    "league": "Copa del Rey",
+    "result_home": 0,
+    "result_away": 3,
+    "scorers": [
+      {
+        "player_name": "Romain Del Castillo",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Lucas Torró",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Raúl García",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f51017",
+    "espn_id": "401936407",
+    "home_team": "Coria",
+    "away_team": "Málaga",
+    "match_date": "2026-12-03T20:00Z",
+    "league": "Copa del Rey",
+    "result_home": 0,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Juani",
+        "goals": 2,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f5101a",
+    "espn_id": "401936410",
+    "home_team": "Real Jaen CF",
+    "away_team": "Valencia",
+    "match_date": "2026-12-03T20:00Z",
+    "league": "Copa del Rey",
+    "result_home": 0,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Harvey Elliott",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f51023",
+    "espn_id": "401936419",
+    "home_team": "Real Zaragoza",
+    "away_team": "Burgos",
+    "match_date": "2026-12-03T20:00Z",
+    "league": "Copa del Rey",
+    "result_home": 5,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Yussif Saidu",
+        "goals": 2,
+        "team": "home"
+      },
+      {
+        "player_name": "Pau Sans",
+        "goals": 2,
+        "team": "home"
+      },
+      {
+        "player_name": "Edu Espiau",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
   }
 ]
