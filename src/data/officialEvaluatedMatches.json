@@ -24222,7 +24222,7 @@
       },
       {
         "player_name": "Yusuf Akhamrich",
-        "goals": 1,
+        "goals": 2,
         "team": "away"
       },
       {
@@ -24242,6 +24242,21 @@
       },
       {
         "player_name": "Keyrol Figueroa",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Idris El Mizouni",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Armando Dobra",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Jaheim Headley",
         "goals": 1,
         "team": "home"
       }
@@ -24442,6 +24457,320 @@
         "player_name": "Elliot Embleton",
         "goals": 1,
         "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e28",
+    "espn_id": "401882777",
+    "home_team": "Villarreal",
+    "away_team": "Real Sociedad",
+    "match_date": "2026-12-05T17:30Z",
+    "league": "LaLiga",
+    "result_home": 3,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Carlos Romero",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Georges Mikautadze",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Luka Sucic",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Ayoze Pérez",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e25",
+    "espn_id": "401882783",
+    "home_team": "Barcelona",
+    "away_team": "Celta Vigo",
+    "match_date": "2026-12-05T20:00Z",
+    "league": "LaLiga",
+    "result_home": 4,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Gavi",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Anthony Gordon",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Raphinha",
+        "goals": 2,
+        "team": "home"
+      },
+      {
+        "player_name": "Williot Swedberg",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e21",
+    "espn_id": "401879210",
+    "home_team": "Manchester United",
+    "away_team": "Coventry City",
+    "match_date": "2026-12-05T16:35Z",
+    "league": "Premier League",
+    "result_home": 3,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Matheus Cunha",
+        "goals": 2,
+        "team": "home"
+      },
+      {
+        "player_name": "Bruno Fernandes",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Jack Rudoni",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e28",
+    "espn_id": "401878747",
+    "home_team": "Nott. Forest",
+    "away_team": "Brighton",
+    "match_date": "2026-12-05T17:30Z",
+    "league": "Premier League",
+    "result_home": 0,
+    "result_away": 0,
+    "scorers": [],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e25",
+    "espn_id": "401879214",
+    "home_team": "Brentford",
+    "away_team": "Manchester City",
+    "match_date": "2026-12-05T20:00Z",
+    "league": "Premier League",
+    "result_home": 1,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Erling Haaland",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Igor Thiago",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-0000000885a5",
+    "espn_id": "401875023",
+    "home_team": "Frosinone",
+    "away_team": "Inter Milan",
+    "match_date": "2026-12-05T17:00Z",
+    "league": "Serie A",
+    "result_home": 4,
+    "result_away": 4,
+    "scorers": [
+      {
+        "player_name": "Farès Ghedjemis",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Marcus Thuram",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Anthony Oyono",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Tomas Bobcek",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Alessio Zerbin",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Pio Esposito",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Luis Henrique",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-0000000885ac",
+    "espn_id": "401874788",
+    "home_team": "Napoli",
+    "away_team": "Lecce",
+    "match_date": "2026-12-05T19:45Z",
+    "league": "Serie A",
+    "result_home": 0,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Willem Geubbels",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-00000008a276",
+    "espn_id": "401884714",
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "Werder Bremen",
+    "match_date": "2026-12-05T17:30Z",
+    "league": "Bundesliga",
+    "result_home": 2,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Mick Schmetgens",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Farès Chaïbi",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f505dd",
+    "espn_id": "401933789",
+    "home_team": "Dover Athletic",
+    "away_team": "Leicester City",
+    "match_date": "2026-12-05T17:15Z",
+    "league": "FA Cup",
+    "result_home": 0,
+    "result_away": 5,
+    "scorers": [
+      {
+        "player_name": "Emil Riis Jakobsen",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Caleb Okoli",
+        "goals": 2,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f505df",
+    "espn_id": "401933791",
+    "home_team": "Barrow",
+    "away_team": "Kidderminster Harriers",
+    "match_date": "2026-12-05T20:00Z",
+    "league": "FA Cup",
+    "result_home": 3,
+    "result_away": 3,
+    "scorers": [
+      {
+        "player_name": "Siyabonga Ligendza",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Xavier Benjamin",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Callum Stewart",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Cian Harries",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Arian Allen",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Keaton Ward",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Kelsey Mooney",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Rekeem Harper",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Sam Austin",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Thierry Latty-Fairweather",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Layton Love",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Innes Cameron",
+        "goals": 1,
+        "team": "home"
       }
     ],
     "completed": true

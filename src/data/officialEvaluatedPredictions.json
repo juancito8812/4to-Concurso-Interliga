@@ -2968,5 +2968,79 @@
       "Resultado correcto (+3 pts)",
       "Goleador acertado: Michael Olise (+1 pt)"
     ]
+  },
+  {
+    "id": "a0d12176-ad80-4c5b-a65a-62f67db8e6b8",
+    "user_id": "a595517a-1160-493a-b24e-e14bba1956d4",
+    "display_name": "Noel Cordero Velázquez",
+    "match_id": "00000000-0000-4000-8000-000000089e25",
+    "home_score": 4,
+    "away_score": 0,
+    "created_at": "2026-12-05T06:02:06.311008+00:00",
+    "scorers": [
+      {
+        "player_name": "Raphinha",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Karim Adeyemi",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Gabriel Jesus",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Fermín López",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "points": 5,
+    "pointsDetails": [
+      "Resultado correcto (+3 pts)",
+      "Diferencia de 1 gol (+1 pt)",
+      "Goleador acertado: Raphinha (+1 pt)"
+    ]
+  },
+  {
+    "id": "2522d03c-7cd3-43e1-8d22-e1edb7ceee80",
+    "user_id": "03c4147f-45ed-41ca-a921-9c40b00edc8e",
+    "display_name": "Asere1995",
+    "match_id": "00000000-0000-4000-8000-000000089e25",
+    "home_score": 3,
+    "away_score": 1,
+    "created_at": "2026-12-03T18:06:34.122536+00:00",
+    "scorers": [
+      {
+        "player_name": "Raphinha",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Karim Adeyemi",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Borja Iglesias",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Dani Olmo",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "points": 5,
+    "pointsDetails": [
+      "Resultado correcto (+3 pts)",
+      "Diferencia de 1 gol (+1 pt)",
+      "Goleador acertado: Raphinha (+1 pt)"
+    ]
   }
 ]
