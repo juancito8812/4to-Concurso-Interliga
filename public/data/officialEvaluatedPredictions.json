@@ -2927,5 +2927,46 @@
     "scorers": [],
     "points": 0,
     "pointsDetails": []
+  },
+  {
+    "id": "36ee5ed4-93f0-4880-9cc0-a4b2a1ddbb6c",
+    "user_id": "836a17f7-37f6-427f-a0fe-eedcf66a082d",
+    "display_name": "JOKENON93",
+    "match_id": "00000000-0000-4000-8000-00000008a27a",
+    "home_score": 5,
+    "away_score": 1,
+    "created_at": "2026-12-02T01:11:26.272491+00:00",
+    "scorers": [
+      {
+        "player_name": "Luis Díaz",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Michael Olise",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Tom Bischof",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Felix Götze",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Aleksandar Pavlovic",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "points": 4,
+    "pointsDetails": [
+      "Resultado correcto (+3 pts)",
+      "Goleador acertado: Michael Olise (+1 pt)"
+    ]
   }
 ]

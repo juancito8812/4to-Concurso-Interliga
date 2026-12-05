@@ -23672,5 +23672,120 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e22",
+    "espn_id": "401882786",
+    "home_team": "Alavés",
+    "away_team": "Espanyol",
+    "match_date": "2026-12-04T20:00Z",
+    "league": "LaLiga",
+    "result_home": 2,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Lucas Boyé",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Clemens Riedel",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Roberto Fernández",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Toni Martínez",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-0000000885a6",
+    "espn_id": "401874984",
+    "home_team": "Bologna",
+    "away_team": "Roma",
+    "match_date": "2026-12-04T19:45Z",
+    "league": "Serie A",
+    "result_home": 1,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Tommaso Pobega",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-00000008a27a",
+    "espn_id": "401884718",
+    "home_team": "Bayern Munich",
+    "away_team": "SC Paderborn 07",
+    "match_date": "2026-12-04T19:30Z",
+    "league": "Bundesliga",
+    "result_home": 1,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Michael Olise",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f505e1",
+    "espn_id": "401933793",
+    "home_team": "Wimborne Town",
+    "away_team": "Bradford City",
+    "match_date": "2026-12-04T19:30Z",
+    "league": "FA Cup",
+    "result_home": 0,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Callum Connolly",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Nick Powell",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f505fa",
+    "espn_id": "401933818",
+    "home_team": "Wycombe Wanderers",
+    "away_team": "Milton Keynes Dons",
+    "match_date": "2026-12-04T19:45Z",
+    "league": "FA Cup",
+    "result_home": 0,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Ben Wiles",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Aaron Collins",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
   }
 ]
