@@ -3042,5 +3042,17 @@
       "Diferencia de 1 gol (+1 pt)",
       "Goleador acertado: Raphinha (+1 pt)"
     ]
+  },
+  {
+    "id": "32971080-a324-4fe6-97d9-d7e1595efc77",
+    "user_id": "b2ff86ea-a2f0-4fb6-9095-e87fe5ec093b",
+    "display_name": "ARS",
+    "match_id": "00000000-0000-4000-8000-000000088e20",
+    "home_score": 2,
+    "away_score": 3,
+    "created_at": "2026-12-02T01:12:28.433414+00:00",
+    "scorers": [],
+    "points": 0,
+    "pointsDetails": []
   }
 ]
