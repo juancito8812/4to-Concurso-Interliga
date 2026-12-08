@@ -23995,7 +23995,7 @@
         "team": "away"
       },
       {
-        "player_name": "Andrej Ilić",
+        "player_name": "Andrej Ilic",
         "goals": 1,
         "team": "home"
       },
@@ -25270,6 +25270,128 @@
     "scorers": [
       {
         "player_name": "Charlie Lakin",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e21",
+    "espn_id": "401882778",
+    "home_team": "Sevilla",
+    "away_team": "Málaga",
+    "match_date": "2026-12-07T20:00Z",
+    "league": "LaLiga",
+    "result_home": 6,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Rubén Vargas",
+        "goals": 2,
+        "team": "home"
+      },
+      {
+        "player_name": "Gabriel Suazo",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Youssouf Fofana",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Peque",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Isaac Romero",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-0000000885aa",
+    "espn_id": "401875011",
+    "home_team": "Venezia",
+    "away_team": "Sassuolo",
+    "match_date": "2026-12-07T17:30Z",
+    "league": "Serie A",
+    "result_home": 2,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Kieron Bowie",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Andrea Adorante",
+        "goals": 2,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-0000000885a7",
+    "espn_id": "401875107",
+    "home_team": "Fiorentina",
+    "away_team": "Cagliari",
+    "match_date": "2026-12-07T19:45Z",
+    "league": "Serie A",
+    "result_home": 3,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Michel Adopo",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Mateo Pellegrino",
+        "goals": 2,
+        "team": "home"
+      },
+      {
+        "player_name": "Christ Inao Oulaï",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f505e9",
+    "espn_id": "401933801",
+    "home_team": "Guiseley",
+    "away_team": "Notts County",
+    "match_date": "2026-12-07T19:30Z",
+    "league": "FA Cup",
+    "result_home": 2,
+    "result_away": 4,
+    "scorers": [
+      {
+        "player_name": "Luka Smyth",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Hindolo Mustapha",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Cameron Harry Wilson",
+        "goals": 2,
+        "team": "home"
+      },
+      {
+        "player_name": "Lucas Ness",
         "goals": 1,
         "team": "away"
       }
