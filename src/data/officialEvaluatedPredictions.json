@@ -3054,5 +3054,72 @@
     "scorers": [],
     "points": 0,
     "pointsDetails": []
+  },
+  {
+    "id": "a41aadcd-806c-457b-8816-3ba6d1edad02",
+    "user_id": "836a17f7-37f6-427f-a0fe-eedcf66a082d",
+    "display_name": "JOKENON93",
+    "match_id": "00000000-0000-4000-8000-000017f4bd94",
+    "home_score": 6,
+    "away_score": 0,
+    "created_at": "2026-12-02T01:11:27.613181+00:00",
+    "scorers": [
+      {
+        "player_name": "Aleksandar Pavlovic",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Lennart Karl",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Konrad Laimer",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Tom Bischof",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Luis Díaz",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "points": 1,
+    "pointsDetails": [
+      "Goleador acertado: Lennart Karl (+1 pt)"
+    ]
+  },
+  {
+    "id": "7895fd76-1606-4d3b-ab7f-cfff815df70d",
+    "user_id": "03c4147f-45ed-41ca-a921-9c40b00edc8e",
+    "display_name": "Asere1995",
+    "match_id": "00000000-0000-4000-8000-000017f4bd95",
+    "home_score": 1,
+    "away_score": 1,
+    "created_at": "2026-12-03T18:07:39.525858+00:00",
+    "scorers": [
+      {
+        "player_name": "Raphinha",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Erling Haaland",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "points": 3,
+    "pointsDetails": [
+      "Diferencia de 1 gol (+1 pt)",
+      "Goleador acertado: Raphinha (+1 pt)",
+      "Goleador acertado: Erling Haaland (+1 pt)"
+    ]
   }
 ]

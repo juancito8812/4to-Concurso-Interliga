@@ -25397,5 +25397,271 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bd9a",
+    "espn_id": "401915290",
+    "home_team": "Viking FK",
+    "away_team": "Feyenoord",
+    "match_date": "2026-12-08T17:45Z",
+    "league": "Champions League",
+    "result_home": 3,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Kristoffer Askildsen",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Peter Christiansen",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Givairo Read",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Gianni Stensness",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Luciano Valente",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bdec",
+    "espn_id": "401915372",
+    "home_team": "Villarreal",
+    "away_team": "SABAH FK",
+    "match_date": "2026-12-08T17:45Z",
+    "league": "Champions League",
+    "result_home": 4,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Ayoze Pérez",
+        "goals": 2,
+        "team": "home"
+      },
+      {
+        "player_name": "Veljko Simic",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Steve Solvet",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Pape Gueye",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Georges Mikautadze",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bd99",
+    "espn_id": "401915289",
+    "home_team": "AEK Athens",
+    "away_team": "Galatasaray SK",
+    "match_date": "2026-12-08T20:00Z",
+    "league": "Champions League",
+    "result_home": 3,
+    "result_away": 3,
+    "scorers": [
+      {
+        "player_name": "Luka Jovic",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Lucas Torreira",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Baris Alper Yilmaz",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Zini",
+        "goals": 2,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bd98",
+    "espn_id": "401915288",
+    "home_team": "Roma",
+    "away_team": "Sporting Clube de Portugal",
+    "match_date": "2026-12-08T20:00Z",
+    "league": "Champions League",
+    "result_home": 0,
+    "result_away": 0,
+    "scorers": [],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bd96",
+    "espn_id": "401915286",
+    "home_team": "Aston Villa",
+    "away_team": "Paris Saint-Germain",
+    "match_date": "2026-12-08T20:00Z",
+    "league": "Champions League",
+    "result_home": 1,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Leon Goretzka",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Willian Pacho",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bd95",
+    "espn_id": "401915285",
+    "home_team": "Barcelona",
+    "away_team": "Manchester City",
+    "match_date": "2026-12-08T20:00Z",
+    "league": "Champions League",
+    "result_home": 2,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Fermín López",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Erling Haaland",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Raphinha",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bd94",
+    "espn_id": "401915284",
+    "home_team": "Bayern Munich",
+    "away_team": "SK Slavia Praha",
+    "match_date": "2026-12-08T20:00Z",
+    "league": "Champions League",
+    "result_home": 3,
+    "result_away": 5,
+    "scorers": [
+      {
+        "player_name": "Hiroki Ito",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "David Jurásek",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Oskar Kubiak",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Lennart Karl",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Michael Olise",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Mubarak Suleiman",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bdeb",
+    "espn_id": "401915371",
+    "home_team": "Manchester United",
+    "away_team": "RB Leipzig",
+    "match_date": "2026-12-08T20:00Z",
+    "league": "Champions League",
+    "result_home": 1,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Mason Mount",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Ridle Baku",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bd97",
+    "espn_id": "401915287",
+    "home_team": "Napoli",
+    "away_team": "Club Brujas",
+    "match_date": "2026-12-08T20:00Z",
+    "league": "Champions League",
+    "result_home": 2,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Rasmus Højlund",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Nicolo Tresoldi",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Kevin De Bruyne",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
   }
 ]
