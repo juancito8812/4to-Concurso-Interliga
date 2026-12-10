@@ -25925,5 +25925,980 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4be77",
+    "espn_id": "401915511",
+    "home_team": "Anderlecht",
+    "away_team": "Hoffenheim",
+    "match_date": "2026-12-10T17:45Z",
+    "league": "Europa League",
+    "result_home": 1,
+    "result_away": 4,
+    "scorers": [
+      {
+        "player_name": "Adam Hlozek",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Fisnik Asllani",
+        "goals": 3,
+        "team": "away"
+      },
+      {
+        "player_name": "Ali Maamar",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4be6c",
+    "espn_id": "401915500",
+    "home_team": "Ararat-Armenia",
+    "away_team": "NEC",
+    "match_date": "2026-12-10T17:45Z",
+    "league": "Europa League",
+    "result_home": 2,
+    "result_away": 3,
+    "scorers": [
+      {
+        "player_name": "Carlos França",
+        "goals": 2,
+        "team": "home"
+      },
+      {
+        "player_name": "Noé Lebreton",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Kaj Sierhuis",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Bryan Linssen",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4be66",
+    "espn_id": "401915494",
+    "home_team": "AZ Alkmaar",
+    "away_team": "Sturm Graz",
+    "match_date": "2026-12-10T17:45Z",
+    "league": "Europa League",
+    "result_home": 1,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Bendegúz Kovács",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4be6b",
+    "espn_id": "401915499",
+    "home_team": "Hapoel Be'er Sheva",
+    "away_team": "Juventus",
+    "match_date": "2026-12-10T17:45Z",
+    "league": "Europa League",
+    "result_home": 1,
+    "result_away": 5,
+    "scorers": [
+      {
+        "player_name": "Jeff Ekhator",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Nico González",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Randal Kolo Muani",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "João Victor",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4be68",
+    "espn_id": "401915496",
+    "home_team": "Jagiellonia",
+    "away_team": "Crystal Palace",
+    "match_date": "2026-12-10T17:45Z",
+    "league": "Europa League",
+    "result_home": 2,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Jørgen Strand Larsen",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Ousmane Sow",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Kajetan Szmyt",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Eddie Nketiah",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4be67",
+    "espn_id": "401915495",
+    "home_team": "Olympique de Marseille",
+    "away_team": "Celta Vigo",
+    "match_date": "2026-12-10T17:45Z",
+    "league": "Europa League",
+    "result_home": 1,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Hugo Álvarez",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Igor Paixão",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4be5f",
+    "espn_id": "401915487",
+    "home_team": "Celje",
+    "away_team": "PAE Olympiakos SFP",
+    "match_date": "2026-12-10T17:45Z",
+    "league": "Europa League",
+    "result_home": 1,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Benjamin Verbic",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Jota Silva",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4be6a",
+    "espn_id": "401915498",
+    "home_team": "AC Omonia",
+    "away_team": "Celtic",
+    "match_date": "2026-12-10T17:45Z",
+    "league": "Europa League",
+    "result_home": 2,
+    "result_away": 3,
+    "scorers": [
+      {
+        "player_name": "Muamer Tankovic",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Camilo Durán",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Ewandro",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Yang Hyun-Jun",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Kasper Høgh",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4be69",
+    "espn_id": "401915497",
+    "home_team": "Rennes",
+    "away_team": "Dinamo Zagreb",
+    "match_date": "2026-12-10T17:45Z",
+    "league": "Europa League",
+    "result_home": 2,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Daniel Rodríguez",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Sebastian Szymanski",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Esteban Lepaul",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4be65",
+    "espn_id": "401915493",
+    "home_team": "AC Milan",
+    "away_team": "Sunderland",
+    "match_date": "2026-12-10T20:00Z",
+    "league": "Europa League",
+    "result_home": 3,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Gonçalo Ramos",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Ardon Jashari",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Francesco Camarda",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4be60",
+    "espn_id": "401915488",
+    "home_team": "Bournemouth",
+    "away_team": "Viktoria Plzeň",
+    "match_date": "2026-12-10T20:00Z",
+    "league": "Europa League",
+    "result_home": 2,
+    "result_away": 3,
+    "scorers": [
+      {
+        "player_name": "Junior Kroupi",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Christophe Kabongo",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Amine Adli",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Filip Prebsl",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Tobiás Paliscák",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4be63",
+    "espn_id": "401915491",
+    "home_team": "Benfica",
+    "away_team": "OFI",
+    "match_date": "2026-12-10T20:00Z",
+    "league": "Europa League",
+    "result_home": 6,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Vangelis Pavlidis",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Claudio Echeverri",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Alexander Bah",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Fredrik Aursnes",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Andreas Schjelderup",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Taxiarchis Fountas",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Dodi Lukébakio",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4be5e",
+    "espn_id": "401915486",
+    "home_team": "Lech Poznań",
+    "away_team": "Ferencváros",
+    "match_date": "2026-12-10T20:00Z",
+    "league": "Europa League",
+    "result_home": 2,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Yannick Agnero",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Lenny Joseph",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4be76",
+    "espn_id": "401915510",
+    "home_team": "Levski Sofia",
+    "away_team": "Lillestrøm",
+    "match_date": "2026-12-10T20:00Z",
+    "league": "Europa League",
+    "result_home": 3,
+    "result_away": 3,
+    "scorers": [
+      {
+        "player_name": "Serginho",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Thomas Lehne Olsen",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "El Mehdi El Moubarik",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Ylldren Ibrahimaj",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Gustav Nyheim",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Kristian Dimitrov",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4be5d",
+    "espn_id": "401915485",
+    "home_team": "Olympique Lyon",
+    "away_team": "Royale Union Saint-Gilloise",
+    "match_date": "2026-12-10T20:00Z",
+    "league": "Europa League",
+    "result_home": 2,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Guilherme Smith",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Kail Boudache",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Corentin Tolisso",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Massiré Sylla",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4be61",
+    "espn_id": "401915489",
+    "home_team": "Red Bull Salzburg",
+    "away_team": "Sparta Prague",
+    "match_date": "2026-12-10T20:00Z",
+    "league": "Europa League",
+    "result_home": 1,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Nikolas Veratschnig",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4be62",
+    "espn_id": "401915490",
+    "home_team": "Real Sociedad",
+    "away_team": "Torreense",
+    "match_date": "2026-12-10T20:00Z",
+    "league": "Europa League",
+    "result_home": 3,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Jorge Aguirre",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Malik Abubakari",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Takefusa Kubo",
+        "goals": 2,
+        "team": "home"
+      },
+      {
+        "player_name": "Orri Óskarsson",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bf59",
+    "espn_id": "401915737",
+    "home_team": "FK Kairat",
+    "away_team": "Universitatea Craiova",
+    "match_date": "2026-12-10T15:30Z",
+    "league": "Conference League",
+    "result_home": 0,
+    "result_away": 3,
+    "scorers": [
+      {
+        "player_name": "Stefan Baiaram",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Nikola Stevanovic",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Carlos Mora",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bf98",
+    "espn_id": "401915800",
+    "home_team": "FC København",
+    "away_team": "Lugano",
+    "match_date": "2026-12-10T17:45Z",
+    "league": "Conference League",
+    "result_home": 1,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Dereck Moncada",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Andreas Cornelius",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bf58",
+    "espn_id": "401915736",
+    "home_team": "Getafe",
+    "away_team": "Inter Club d'Escaldes",
+    "match_date": "2026-12-10T17:45Z",
+    "league": "Conference League",
+    "result_home": 4,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Faysal Choaib",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Ramón Terrats",
+        "goals": 2,
+        "team": "home"
+      },
+      {
+        "player_name": "Enes Ünal",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Zaid Romero",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bf97",
+    "espn_id": "401915799",
+    "home_team": "Iberia 1999",
+    "away_team": "Red Star Belgrade",
+    "match_date": "2026-12-10T17:45Z",
+    "league": "Conference League",
+    "result_home": 0,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Mohammad Abu Fani",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bf57",
+    "espn_id": "401915735",
+    "home_team": "KuPS",
+    "away_team": "CSKA Sofia",
+    "match_date": "2026-12-10T17:45Z",
+    "league": "Conference League",
+    "result_home": 0,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Santiago Godoy",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bf96",
+    "espn_id": "401915798",
+    "home_team": "Lincoln Red Imps",
+    "away_team": "Midtjylland",
+    "match_date": "2026-12-10T17:45Z",
+    "league": "Conference League",
+    "result_home": 0,
+    "result_away": 4,
+    "scorers": [
+      {
+        "player_name": "Friday Etim",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Mileta Rajovic",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Rasmus Kristensen",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Stanley Iheanacho",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bf56",
+    "espn_id": "401915734",
+    "home_team": "Riga",
+    "away_team": "Atalanta",
+    "match_date": "2026-12-10T17:45Z",
+    "league": "Conference League",
+    "result_home": 1,
+    "result_away": 6,
+    "scorers": [
+      {
+        "player_name": "Éderson",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Jon Rowe",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Charles De Ketelaere",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Lazar Samardzic",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Raivis Andris Jurkovskis",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bf55",
+    "espn_id": "401915733",
+    "home_team": "Freiburg",
+    "away_team": "Panathinaikos",
+    "match_date": "2026-12-10T17:45Z",
+    "league": "Conference League",
+    "result_home": 2,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Elmin Rastoder",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Matthias Ginter",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Igor Matanovic",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bf95",
+    "espn_id": "401915797",
+    "home_team": "Brann",
+    "away_team": "Braga",
+    "match_date": "2026-12-10T17:45Z",
+    "league": "Conference League",
+    "result_home": 1,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Ulrick Mathisen",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bf94",
+    "espn_id": "401915796",
+    "home_team": "Trabzonspor",
+    "away_team": "Jablonec",
+    "match_date": "2026-12-10T17:45Z",
+    "league": "Conference League",
+    "result_home": 2,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Paul Onuachu",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Fabinho",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bf93",
+    "espn_id": "401915795",
+    "home_team": "AGF",
+    "away_team": "Twente",
+    "match_date": "2026-12-10T20:00Z",
+    "league": "Conference League",
+    "result_home": 1,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Frederik Emmery",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bf54",
+    "espn_id": "401915732",
+    "home_team": "Brighton",
+    "away_team": "AS Monaco FC",
+    "match_date": "2026-12-10T20:00Z",
+    "league": "Conference League",
+    "result_home": 2,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Ibrahim Osman",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Yasin Ayari",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Edan Diop",
+        "goals": 2,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4beed",
+    "espn_id": "401915629",
+    "home_team": "Egnatia",
+    "away_team": "Kauno Žalgiris",
+    "match_date": "2026-12-10T20:00Z",
+    "league": "Conference League",
+    "result_home": 3,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Daniel Claude Junior Adjessa",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Gabriel Debeljuh",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Geralb Smajli",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bf92",
+    "espn_id": "401915794",
+    "home_team": "Thun",
+    "away_team": "Gent",
+    "match_date": "2026-12-10T20:00Z",
+    "league": "Conference League",
+    "result_home": 2,
+    "result_away": 3,
+    "scorers": [
+      {
+        "player_name": "Nils Reichmuth",
+        "goals": 2,
+        "team": "home"
+      },
+      {
+        "player_name": "Ibrahima Cisse",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Tiago Araújo",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Siebe van der Heyden",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bf90",
+    "espn_id": "401915792",
+    "home_team": "Hajduk Split",
+    "away_team": "Nordsjælland",
+    "match_date": "2026-12-10T20:00Z",
+    "league": "Conference League",
+    "result_home": 0,
+    "result_away": 4,
+    "scorers": [
+      {
+        "player_name": "Mark Brink Christensen",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Ibrahim Adel",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Hjalte Boe Rasmussen",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Runar Norheim",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bf91",
+    "espn_id": "401915793",
+    "home_team": "Hearts",
+    "away_team": "Borac Banja Luka",
+    "match_date": "2026-12-10T20:00Z",
+    "league": "Conference League",
+    "result_home": 1,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Joshua McPake",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4beec",
+    "espn_id": "401915628",
+    "home_team": "Mjällby",
+    "away_team": "Pafos FC",
+    "match_date": "2026-12-10T20:00Z",
+    "league": "Conference League",
+    "result_home": 0,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Anderson Silva",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4beee",
+    "espn_id": "401915630",
+    "home_team": "Sint-Truiden",
+    "away_team": "AFC Ajax",
+    "match_date": "2026-12-10T20:00Z",
+    "league": "Conference League",
+    "result_home": 2,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Samed Bazdar",
+        "goals": 2,
+        "team": "home"
+      }
+    ],
+    "completed": true
   }
 ]
