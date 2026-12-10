@@ -5851,8 +5851,34 @@
     "match_date": "2026-12-09T19:00Z",
     "league": "LaLiga",
     "result_home": 0,
-    "result_away": 0,
-    "scorers": [],
+    "result_away": 5,
+    "scorers": [
+      {
+        "player_name": "Beñat Gerenabarrena",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Oihan Sancet",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Iñigo Ruiz de Galarreta",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Aymeric Laporte",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Álex Berenguer",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
     "completed": true
   },
   {
@@ -25660,6 +25686,242 @@
         "player_name": "Kevin De Bruyne",
         "goals": 1,
         "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bd93",
+    "espn_id": "401915283",
+    "home_team": "Real Betis",
+    "away_team": "Como",
+    "match_date": "2026-12-09T17:45Z",
+    "league": "Champions League",
+    "result_home": 0,
+    "result_away": 0,
+    "scorers": [],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bd92",
+    "espn_id": "401915282",
+    "home_team": "Slovan Bratislava",
+    "away_team": "Shakhtar Donetsk",
+    "match_date": "2026-12-09T17:45Z",
+    "league": "Champions League",
+    "result_home": 0,
+    "result_away": 3,
+    "scorers": [
+      {
+        "player_name": "Alisson Santana",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Marlon Gomes",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Luca Meirelles",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bde7",
+    "espn_id": "401915367",
+    "home_team": "Arsenal",
+    "away_team": "Real Madrid",
+    "match_date": "2026-12-09T20:00Z",
+    "league": "Champions League",
+    "result_home": 2,
+    "result_away": 4,
+    "scorers": [
+      {
+        "player_name": "Kylian Mbappé",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Yan Diomande",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Martin Ødegaard",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Viktor Gyökeres",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Jude Bellingham",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bde8",
+    "espn_id": "401915368",
+    "home_team": "Borussia Dortmund",
+    "away_team": "Inter Milan",
+    "match_date": "2026-12-09T20:00Z",
+    "league": "Champions League",
+    "result_home": 2,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Federico Dimarco",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Serhou Guirassy",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Maximilian Beier",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bd91",
+    "espn_id": "401915281",
+    "home_team": "LASK Linz",
+    "away_team": "Fenerbahçe",
+    "match_date": "2026-12-09T20:00Z",
+    "league": "Champions League",
+    "result_home": 2,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Matteo Guendouzi",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Samuel Adeniran",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Mason Greenwood",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Christoph Lang",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bdea",
+    "espn_id": "401915370",
+    "home_team": "Lens",
+    "away_team": "FK Bodø/Glimt",
+    "match_date": "2026-12-09T20:00Z",
+    "league": "Champions League",
+    "result_home": 4,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Florian Thauvin",
+        "goals": 2,
+        "team": "home"
+      },
+      {
+        "player_name": "Franjo Ivanovic",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Andrija Bulatovic",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bde9",
+    "espn_id": "401915369",
+    "home_team": "Liverpool",
+    "away_team": "Porto",
+    "match_date": "2026-12-09T20:00Z",
+    "league": "Champions League",
+    "result_home": 1,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Florian Wirtz",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Pepê",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Borja Sainz",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bde6",
+    "espn_id": "401915366",
+    "home_team": "PSV",
+    "away_team": "Atlético Madrid",
+    "match_date": "2026-12-09T20:00Z",
+    "league": "Champions League",
+    "result_home": 1,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Alejandro Grimaldo",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Ricardo Pepi",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bde5",
+    "espn_id": "401915365",
+    "home_team": "Stuttgart",
+    "away_team": "Lille",
+    "match_date": "2026-12-09T20:00Z",
+    "league": "Champions League",
+    "result_home": 0,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Ayase Ueda",
+        "goals": 1,
+        "team": "away"
       }
     ],
     "completed": true
