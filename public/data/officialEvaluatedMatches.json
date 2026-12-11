@@ -26900,5 +26900,33 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4be64",
+    "espn_id": "401915492",
+    "home_team": "Bayer Leverkusen",
+    "away_team": "Beşiktaş",
+    "match_date": "2026-12-10T20:00Z",
+    "league": "Europa League",
+    "result_home": 4,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Afonso Moreira",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Christian Kofane",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Jarell Quansah",
+        "goals": 2,
+        "team": "home"
+      }
+    ],
+    "completed": true
   }
 ]
