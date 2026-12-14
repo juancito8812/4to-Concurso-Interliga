@@ -3174,5 +3174,28 @@
       "Goleador acertado: Fermín López (+1 pt)",
       "Goleador acertado: Karim Adeyemi (+1 pt)"
     ]
+  },
+  {
+    "id": "6e099647-262b-43eb-a4ed-afd28cc8ea74",
+    "user_id": "836a17f7-37f6-427f-a0fe-eedcf66a082d",
+    "display_name": "JOKENON93",
+    "match_id": "00000000-0000-4000-8000-00000008a283",
+    "home_score": 0,
+    "away_score": 2,
+    "created_at": "2026-12-02T01:11:28.551658+00:00",
+    "scorers": [
+      {
+        "player_name": "Luis Díaz",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Lennart Karl",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "points": 0,
+    "pointsDetails": []
   }
 ]
