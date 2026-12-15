@@ -27870,5 +27870,97 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e2a",
+    "espn_id": "401882772",
+    "home_team": "Espanyol",
+    "away_team": "Celta Vigo",
+    "match_date": "2026-12-14T20:00Z",
+    "league": "LaLiga",
+    "result_home": 1,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Javi Hernandez",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Ilaix Moriba",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e2c",
+    "espn_id": "401879205",
+    "home_team": "Hull City",
+    "away_team": "Tottenham",
+    "match_date": "2026-12-14T20:00Z",
+    "league": "Premier League",
+    "result_home": 2,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Oliver McBurnie",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-0000000885a1",
+    "espn_id": "401875032",
+    "home_team": "Atalanta",
+    "away_team": "Genoa",
+    "match_date": "2026-12-14T17:30Z",
+    "league": "Serie A",
+    "result_home": 3,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Eljif Elmas",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Nikola Krstovic",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Gianluca Scamacca",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-0000000885a0",
+    "espn_id": "401874783",
+    "home_team": "Juventus",
+    "away_team": "Monza",
+    "match_date": "2026-12-14T19:45Z",
+    "league": "Serie A",
+    "result_home": 1,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Nick Woltemade",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Idrissa Touré",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
   }
 ]
