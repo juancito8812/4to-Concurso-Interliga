@@ -28145,5 +28145,244 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4b1bb",
+    "espn_id": "401912251",
+    "home_team": "Napoli",
+    "away_team": "Fiorentina",
+    "match_date": "2026-12-16T20:00Z",
+    "league": "Copa Italia",
+    "result_home": 1,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Alieu Njie",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Costantino Favasuli",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Pedro Gonçalves",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Vanja Milinkovic-Savic",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Christ Inao Oulaï",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Billy Gilmour",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Cher Ndour",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Giovanni Di Lorenzo",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Mateo Pellegrino",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Rasmus Højlund",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Marco Brescianini",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f516a8",
+    "espn_id": "401938088",
+    "home_team": "Castellón",
+    "away_team": "Albacete",
+    "match_date": "2026-12-16T18:00Z",
+    "league": "Copa del Rey",
+    "result_home": 3,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Varo",
+        "goals": 2,
+        "team": "home"
+      },
+      {
+        "player_name": "Ilias Kostis",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f516a5",
+    "espn_id": "401938085",
+    "home_team": "Girona",
+    "away_team": "Alavés",
+    "match_date": "2026-12-16T18:00Z",
+    "league": "Copa del Rey",
+    "result_home": 0,
+    "result_away": 3,
+    "scorers": [
+      {
+        "player_name": "Miguel Rodríguez",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Carles Aleñá",
+        "goals": 2,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f516a2",
+    "espn_id": "401938082",
+    "home_team": "Reus FC Reddis",
+    "away_team": "Real Sociedad",
+    "match_date": "2026-12-16T18:00Z",
+    "league": "Copa del Rey",
+    "result_home": 1,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Pol Fernández",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Orri Óskarsson",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Jon Aramburu",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f516a1",
+    "espn_id": "401938081",
+    "home_team": "Arosa",
+    "away_team": "Atlético Madrid",
+    "match_date": "2026-12-16T20:00Z",
+    "league": "Copa del Rey",
+    "result_home": 0,
+    "result_away": 5,
+    "scorers": [
+      {
+        "player_name": "Cristian Romero",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Arnau Ortiz",
+        "goals": 4,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f516a4",
+    "espn_id": "401938084",
+    "home_team": "Mirandés",
+    "away_team": "Deportivo La Coruña",
+    "match_date": "2026-12-16T20:00Z",
+    "league": "Copa del Rey",
+    "result_home": 1,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Raúl Martínez Moreno",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Adama Traoré",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Bil Nsongo",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f51693",
+    "espn_id": "401938067",
+    "home_team": "Rayo Majadahonda",
+    "away_team": "Osasuna",
+    "match_date": "2026-12-16T20:00Z",
+    "league": "Copa del Rey",
+    "result_home": 2,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Rubén Quintanilla",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Raúl García",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f51695",
+    "espn_id": "401938069",
+    "home_team": "Sant Andreu",
+    "away_team": "Valencia",
+    "match_date": "2026-12-16T20:00Z",
+    "league": "Copa del Rey",
+    "result_home": 1,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Alexis García",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Hugo Duro",
+        "goals": 2,
+        "team": "away"
+      }
+    ],
+    "completed": true
   }
 ]
