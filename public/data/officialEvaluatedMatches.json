@@ -28384,5 +28384,81 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f51694",
+    "espn_id": "401938068",
+    "home_team": "Cádiz",
+    "away_team": "Sporting Gijón",
+    "match_date": "2026-12-17T18:00Z",
+    "league": "Copa del Rey",
+    "result_home": 2,
+    "result_away": 4,
+    "scorers": [
+      {
+        "player_name": "García Pascual",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Aimar Duñabeitia",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Antonio Cordero",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "César Gelabert",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Antonio Casas",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f51699",
+    "espn_id": "401938073",
+    "home_team": "FC Andorra",
+    "away_team": "Tenerife",
+    "match_date": "2026-12-17T18:00Z",
+    "league": "Copa del Rey",
+    "result_home": 1,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Julian Rijkhoff",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Christian Gomis",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Roko Jureskin",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Anes Krdzalic",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Stefan Golubović",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
   }
 ]
