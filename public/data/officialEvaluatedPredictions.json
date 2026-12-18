@@ -3197,5 +3197,17 @@
     ],
     "points": 0,
     "pointsDetails": []
+  },
+  {
+    "id": "e2c9ad99-b054-4380-833b-be3de353a5dd",
+    "user_id": "836a17f7-37f6-427f-a0fe-eedcf66a082d",
+    "display_name": "JOKENON93",
+    "match_id": "00000000-0000-4000-8000-00000008a286",
+    "home_score": 2,
+    "away_score": 2,
+    "created_at": "2026-12-09T04:17:12.120299+00:00",
+    "scorers": [],
+    "points": 0,
+    "pointsDetails": []
   }
 ]

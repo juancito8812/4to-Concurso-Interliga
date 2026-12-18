@@ -29013,5 +29013,114 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088592",
+    "espn_id": "401875016",
+    "home_team": "Frosinone",
+    "away_team": "Lazio",
+    "match_date": "2026-12-18T17:30Z",
+    "league": "Serie A",
+    "result_home": 2,
+    "result_away": 6,
+    "scorers": [
+      {
+        "player_name": "Fisayo Dele-Bashiru",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Gustav Isaksen",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Nicolò Rovella",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Mattia Zaccagni",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Davide Frattesi",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Antonio Raimondo",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Romano Schmid",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088596",
+    "espn_id": "401874996",
+    "home_team": "Lecce",
+    "away_team": "Inter Milan",
+    "match_date": "2026-12-18T19:45Z",
+    "league": "Serie A",
+    "result_home": 1,
+    "result_away": 5,
+    "scorers": [
+      {
+        "player_name": "Pio Esposito",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Nicolò Barella",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Willem Geubbels",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Marcus Thuram",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Ange-Yoan Bonny",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-00000008a286",
+    "espn_id": "401884700",
+    "home_team": "Bayern Munich",
+    "away_team": "Werder Bremen",
+    "match_date": "2026-12-18T19:30Z",
+    "league": "Bundesliga",
+    "result_home": 2,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Luis Díaz",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Dayot Upamecano",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
   }
 ]
