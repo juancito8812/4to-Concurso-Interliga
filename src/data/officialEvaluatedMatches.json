@@ -28460,5 +28460,558 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bf53",
+    "espn_id": "401915731",
+    "home_team": "AFC Ajax",
+    "away_team": "Getafe",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Conference League",
+    "result_home": 1,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Aaron Bouwman",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Alberto Risco",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Zaid Romero",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4beeb",
+    "espn_id": "401915627",
+    "home_team": "AS Monaco FC",
+    "away_team": "Lincoln Red Imps",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Conference League",
+    "result_home": 6,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Edan Diop",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Folarin Balogun",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Matthis Abline",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Mathys Detourbet",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Jordan Teze",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Stanis Idumbo",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4beea",
+    "espn_id": "401915626",
+    "home_team": "Atalanta",
+    "away_team": "Mjällby",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Conference League",
+    "result_home": 4,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Gianluca Scamacca",
+        "goals": 2,
+        "team": "home"
+      },
+      {
+        "player_name": "Lazar Samardzic",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Éderson",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bee7",
+    "espn_id": "401915623",
+    "home_team": "Borac Banja Luka",
+    "away_team": "Riga",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Conference League",
+    "result_home": 0,
+    "result_away": 6,
+    "scorers": [
+      {
+        "player_name": "Orlando Galo",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Muhammed Badamosi",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Caio Martins",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Samuel Pedro",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Meissa Diop",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Ahmed Ankrah",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bede",
+    "espn_id": "401915614",
+    "home_team": "Braga",
+    "away_team": "Egnatia",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Conference League",
+    "result_home": 4,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Pau Víctor",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Diogo Travassos",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Daniel Claude Junior Adjessa",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Ildi Gruda",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Gabriel Silva",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Ricardo Horta",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bedf",
+    "espn_id": "401915615",
+    "home_team": "CSKA Sofia",
+    "away_team": "Thun",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Conference League",
+    "result_home": 4,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Dinis Almeida",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Ioannis Pittas",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Tamimou Ouorou",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Dorian Derbaci",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Joël Zwarts",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bee9",
+    "espn_id": "401915625",
+    "home_team": "Lugano",
+    "away_team": "Sint-Truiden",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Conference League",
+    "result_home": 2,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Antonios Papadopoulos",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bf52",
+    "espn_id": "401915730",
+    "home_team": "Midtjylland",
+    "away_team": "Hajduk Split",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Conference League",
+    "result_home": 0,
+    "result_away": 0,
+    "scorers": [],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bf51",
+    "espn_id": "401915729",
+    "home_team": "Nordsjælland",
+    "away_team": "KuPS",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Conference League",
+    "result_home": 5,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Ibrahim Adel",
+        "goals": 3,
+        "team": "home"
+      },
+      {
+        "player_name": "Prince Amoako",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Hjalte Boe Rasmussen",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Joslyn Luyeye-Lutumba",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bee8",
+    "espn_id": "401915624",
+    "home_team": "Twente",
+    "away_team": "FK Kairat",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Conference League",
+    "result_home": 1,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Krzysztof Kurowski",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bee3",
+    "espn_id": "401915619",
+    "home_team": "Inter Club d'Escaldes",
+    "away_team": "AGF",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Conference League",
+    "result_home": 0,
+    "result_away": 0,
+    "scorers": [],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bee5",
+    "espn_id": "401915621",
+    "home_team": "Jablonec",
+    "away_team": "Iberia 1999",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Conference League",
+    "result_home": 1,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Richard Sedlacek",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bee2",
+    "espn_id": "401915618",
+    "home_team": "Gent",
+    "away_team": "Brann",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Conference League",
+    "result_home": 2,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Momodou Sonko",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Ibrahima Cisse",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bee4",
+    "espn_id": "401915620",
+    "home_team": "Kauno Žalgiris",
+    "away_team": "Freiburg",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Conference League",
+    "result_home": 0,
+    "result_away": 3,
+    "scorers": [
+      {
+        "player_name": "Matthias Ginter",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Vincenzo Grifo",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Max Rosenfelder",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bee1",
+    "espn_id": "401915617",
+    "home_team": "Pafos FC",
+    "away_team": "Hearts",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Conference League",
+    "result_home": 0,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Cláudio Braga",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Rogers Mato",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bee0",
+    "espn_id": "401915616",
+    "home_team": "Panathinaikos",
+    "away_team": "Brighton",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Conference League",
+    "result_home": 1,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Charalambos Kostoulas",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Facundo Pellistri",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bee6",
+    "espn_id": "401915622",
+    "home_team": "Red Star Belgrade",
+    "away_team": "Trabzonspor",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Conference League",
+    "result_home": 2,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Tim Jabol-Folcarelli",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Bamba Dieng",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Tomás Händel",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f4bedd",
+    "espn_id": "401915613",
+    "home_team": "Universitatea Craiova",
+    "away_team": "FC København",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Conference League",
+    "result_home": 0,
+    "result_away": 3,
+    "scorers": [
+      {
+        "player_name": "Thapelo Maseko",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Robert",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Mohamed Elyounoussi",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f51696",
+    "espn_id": "401938070",
+    "home_team": "Granada",
+    "away_team": "Athletic Bilbao",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Copa del Rey",
+    "result_home": 0,
+    "result_away": 6,
+    "scorers": [
+      {
+        "player_name": "Beñat Gerenabarrena",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Robert Navarro",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Nico Williams",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Jesús Areso",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Maroan Sannadi",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000017f516a3",
+    "espn_id": "401938083",
+    "home_team": "Real Ávila",
+    "away_team": "Real Madrid",
+    "match_date": "2026-12-17T20:00Z",
+    "league": "Copa del Rey",
+    "result_home": 1,
+    "result_away": 3,
+    "scorers": [
+      {
+        "player_name": "Denzel Dumfries",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Carlos Espí",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Vinícius Júnior",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
   }
 ]
