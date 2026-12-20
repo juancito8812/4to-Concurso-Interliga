@@ -29522,5 +29522,56 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e39",
+    "espn_id": "401882762",
+    "home_team": "Barcelona",
+    "away_team": "Real Sociedad",
+    "match_date": "2026-12-19T20:00Z",
+    "league": "LaLiga",
+    "result_home": 3,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Raphinha",
+        "goals": 2,
+        "team": "home"
+      },
+      {
+        "player_name": "João Cancelo",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088591",
+    "espn_id": "401874813",
+    "home_team": "Roma",
+    "away_team": "Juventus",
+    "match_date": "2026-12-19T19:45Z",
+    "league": "Serie A",
+    "result_home": 0,
+    "result_away": 3,
+    "scorers": [
+      {
+        "player_name": "Randal Kolo Muani",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Nick Woltemade",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Francisco Conceição",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
   }
 ]
