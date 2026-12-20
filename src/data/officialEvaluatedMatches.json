@@ -29792,5 +29792,191 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e3a",
+    "espn_id": "401882764",
+    "home_team": "Celta Vigo",
+    "away_team": "Atlético Madrid",
+    "match_date": "2026-12-20T15:15Z",
+    "league": "LaLiga",
+    "result_home": 0,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Marcos Llorente",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Dávid Hancko",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e36",
+    "espn_id": "401882766",
+    "home_team": "Alavés",
+    "away_team": "Elche",
+    "match_date": "2026-12-20T17:30Z",
+    "league": "LaLiga",
+    "result_home": 2,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Toni Martínez",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Lucas Boyé",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e35",
+    "espn_id": "401882761",
+    "home_team": "Getafe",
+    "away_team": "Levante",
+    "match_date": "2026-12-20T17:30Z",
+    "league": "LaLiga",
+    "result_home": 1,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Enes Ünal",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e3b",
+    "espn_id": "401879204",
+    "home_team": "Arsenal",
+    "away_team": "Manchester United",
+    "match_date": "2026-12-20T16:30Z",
+    "league": "Premier League",
+    "result_home": 3,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Christos Tzolis",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Piero Hincapié",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Bruno Fernandes",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Kai Havertz",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088595",
+    "espn_id": "401875045",
+    "home_team": "Genoa",
+    "away_team": "Udinese",
+    "match_date": "2026-12-20T17:00Z",
+    "league": "Serie A",
+    "result_home": 0,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Oier Zarraga",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Idrissa Gueye",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-00000008a28c",
+    "espn_id": "401884694",
+    "home_team": "Union Berlin",
+    "away_team": "Hoffenheim",
+    "match_date": "2026-12-20T16:30Z",
+    "league": "Bundesliga",
+    "result_home": 1,
+    "result_away": 5,
+    "scorers": [
+      {
+        "player_name": "Adam Daghim",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Adam Hlozek",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Vladimír Coufal",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Leopold Querfeld",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Valentin Lässig",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-00000008a285",
+    "espn_id": "401884693",
+    "home_team": "Schalke 04",
+    "away_team": "Borussia Mönchengladbach",
+    "match_date": "2026-12-20T18:30Z",
+    "league": "Bundesliga",
+    "result_home": 2,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Hwang Hee-Chan",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Tim Kleindienst",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Mert Can Ayhan",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
   }
 ]
