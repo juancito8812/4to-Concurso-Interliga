@@ -29573,5 +29573,224 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e3b",
+    "espn_id": "401882759",
+    "home_team": "Rayo Vallecano",
+    "away_team": "Málaga",
+    "match_date": "2026-12-20T13:00Z",
+    "league": "LaLiga",
+    "result_home": 3,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Adrián Niño",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Adrià Pedrosa",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Jorge de Frutos",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e35",
+    "espn_id": "401878739",
+    "home_team": "Brighton",
+    "away_team": "Ipswich Town",
+    "match_date": "2026-12-20T14:00Z",
+    "league": "Premier League",
+    "result_home": 4,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Diego Gómez",
+        "goals": 2,
+        "team": "home"
+      },
+      {
+        "player_name": "Pascal Gross",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Yankuba Minteh",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e36",
+    "espn_id": "401879198",
+    "home_team": "Nott. Forest",
+    "away_team": "Everton",
+    "match_date": "2026-12-20T14:00Z",
+    "league": "Premier League",
+    "result_home": 2,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Dan Ndoye",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Liam Delap",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Harrison Armstrong",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e39",
+    "espn_id": "401878738",
+    "home_team": "Sunderland",
+    "away_team": "Crystal Palace",
+    "match_date": "2026-12-20T14:00Z",
+    "league": "Premier League",
+    "result_home": 2,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Darío Osorio",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Nordi Mukiele",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Kevin Danso",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088594",
+    "espn_id": "401874836",
+    "home_team": "Fiorentina",
+    "away_team": "Bologna",
+    "match_date": "2026-12-20T11:30Z",
+    "league": "Serie A",
+    "result_home": 1,
+    "result_away": 3,
+    "scorers": [
+      {
+        "player_name": "Mateo Pellegrino",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Matteo Darmian",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Roberto Piccoli",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Jens Odgaard",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088597",
+    "espn_id": "401874785",
+    "home_team": "Torino",
+    "away_team": "Cagliari",
+    "match_date": "2026-12-20T14:00Z",
+    "league": "Serie A",
+    "result_home": 1,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "Rolando Mandragora",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088598",
+    "espn_id": "401875118",
+    "home_team": "Venezia",
+    "away_team": "Monza",
+    "match_date": "2026-12-20T14:00Z",
+    "league": "Serie A",
+    "result_home": 1,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Akor Adams",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Ebenezer Akinsanmiro",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Gustavo Varela",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-00000008a289",
+    "espn_id": "401884697",
+    "home_team": "Freiburg",
+    "away_team": "Stuttgart",
+    "match_date": "2026-12-20T14:30Z",
+    "league": "Bundesliga",
+    "result_home": 2,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Yuito Suzuki",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Maximilian Mittelstädt",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Keisuke Goto",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
   }
 ]
