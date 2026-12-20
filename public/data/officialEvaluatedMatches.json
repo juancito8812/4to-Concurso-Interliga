@@ -29978,5 +29978,61 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e3c",
+    "espn_id": "401882763",
+    "home_team": "Deportivo La Coruña",
+    "away_team": "Real Madrid",
+    "match_date": "2026-12-20T20:00Z",
+    "league": "LaLiga",
+    "result_home": 0,
+    "result_away": 3,
+    "scorers": [
+      {
+        "player_name": "Kylian Mbappé",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Jude Bellingham",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088593",
+    "espn_id": "401874777",
+    "home_team": "Atalanta",
+    "away_team": "Napoli",
+    "match_date": "2026-12-20T19:45Z",
+    "league": "Serie A",
+    "result_home": 2,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Rasmus Højlund",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Franck Kessié",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Scott McTominay",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Nikola Krstovic",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
   }
 ]
