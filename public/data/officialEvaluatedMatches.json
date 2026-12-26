@@ -30098,5 +30098,109 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e41",
+    "espn_id": "401879197",
+    "home_team": "Everton",
+    "away_team": "Sunderland",
+    "match_date": "2026-12-26T15:00Z",
+    "league": "Premier League",
+    "result_home": 0,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Nilson Angulo",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Noah Sadiki",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e44",
+    "espn_id": "401878734",
+    "home_team": "Fulham",
+    "away_team": "Brighton",
+    "match_date": "2026-12-26T15:00Z",
+    "league": "Premier League",
+    "result_home": 0,
+    "result_away": 4,
+    "scorers": [
+      {
+        "player_name": "Jack Hinshelwood",
+        "goals": 2,
+        "team": "away"
+      },
+      {
+        "player_name": "Charalambos Kostoulas",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Yasin Ayari",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e47",
+    "espn_id": "401879196",
+    "home_team": "Ipswich Town",
+    "away_team": "Brentford",
+    "match_date": "2026-12-26T15:00Z",
+    "league": "Premier League",
+    "result_home": 0,
+    "result_away": 0,
+    "scorers": [],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e45",
+    "espn_id": "401878731",
+    "home_team": "Tottenham",
+    "away_team": "Bournemouth",
+    "match_date": "2026-12-26T15:00Z",
+    "league": "Premier League",
+    "result_home": 1,
+    "result_away": 0,
+    "scorers": [
+      {
+        "player_name": "James Maddison",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e46",
+    "espn_id": "401878733",
+    "home_team": "Hull City",
+    "away_team": "Liverpool",
+    "match_date": "2026-12-26T17:30Z",
+    "league": "Premier League",
+    "result_home": 1,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Alexis Mac Allister",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "John Egan",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
   }
 ]
