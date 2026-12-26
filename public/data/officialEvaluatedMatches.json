@@ -30202,5 +30202,33 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e43",
+    "espn_id": "401878732",
+    "home_team": "Newcastle",
+    "away_team": "Manchester City",
+    "match_date": "2026-12-26T20:00Z",
+    "league": "Premier League",
+    "result_home": 1,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Erling Haaland",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Jacob Murphy",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Jérémy Doku",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
   }
 ]
