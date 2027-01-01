@@ -640,12 +640,12 @@
     "nationality": "Slovenia"
   },
   {
-    "id": "fd-173114",
-    "name": "Konstantinos Panagi",
+    "id": "fd-5335771",
+    "name": "Kyriakos Christodoulou",
     "team": "AC Omonia",
     "league": "Europa League",
-    "position": "Arquero",
-    "nationality": "Cyprus"
+    "position": "Mediocampista",
+    "nationality": ""
   },
   {
     "id": "fd-138564",
@@ -1126,6 +1126,14 @@
     "league": "Conference League",
     "position": "Defensor",
     "nationality": "Netherlands"
+  },
+  {
+    "id": "fd-285885",
+    "name": "Gastón Ávila",
+    "team": "AFC Ajax",
+    "league": "Conference League",
+    "position": "Defensor",
+    "nationality": "Argentina"
   },
   {
     "id": "fd-388080",
@@ -1908,7 +1916,7 @@
     "name": "Daniel Sánchez",
     "team": "Almería",
     "league": "Copa del Rey",
-    "position": "Mediocampista",
+    "position": "Defensor",
     "nationality": ""
   },
   {
@@ -1941,7 +1949,7 @@
     "team": "Almería",
     "league": "Copa del Rey",
     "position": "Mediocampista",
-    "nationality": "Guinea"
+    "nationality": "Mali"
   },
   {
     "id": "fd-214275",
@@ -1998,6 +2006,14 @@
     "league": "Copa del Rey",
     "position": "Defensor",
     "nationality": "Portugal"
+  },
+  {
+    "id": "fd-361800",
+    "name": "Marciano Sanca",
+    "team": "Almería",
+    "league": "Copa del Rey",
+    "position": "Delantero",
+    "nationality": "Guinea-Bissau"
   },
   {
     "id": "fd-347438",
@@ -2077,6 +2093,14 @@
     "team": "Anderlecht",
     "league": "Europa League",
     "position": "Delantero",
+    "nationality": "Belgium"
+  },
+  {
+    "id": "fd-420945",
+    "name": "Alexander De Ridder",
+    "team": "Anderlecht",
+    "league": "Europa League",
+    "position": "Mediocampista",
     "nationality": "Belgium"
   },
   {
@@ -2440,14 +2464,6 @@
     "nationality": "Brazil"
   },
   {
-    "id": "fd-387967",
-    "name": "Davit Petrosyan",
-    "team": "Ararat-Armenia",
-    "league": "Europa League",
-    "position": "Mediocampista",
-    "nationality": "Armenia"
-  },
-  {
     "id": "fd-322483",
     "name": "Edgar Grigoryan",
     "team": "Ararat-Armenia",
@@ -2797,14 +2813,6 @@
     "team": "Arezzo",
     "league": "Copa Italia",
     "position": "Arquero",
-    "nationality": "Italy"
-  },
-  {
-    "id": "fd-157907",
-    "name": "Marco Chiosa",
-    "team": "Arezzo",
-    "league": "Copa Italia",
-    "position": "Defensor",
     "nationality": "Italy"
   },
   {
@@ -3484,8 +3492,8 @@
     "name": "Lamine Camara",
     "team": "AS Monaco FC",
     "league": "Conference League",
-    "position": "Delantero",
-    "nationality": "Mali"
+    "position": "Mediocampista",
+    "nationality": "Senegal"
   },
   {
     "id": "fd-5334546",
@@ -3664,14 +3672,6 @@
     "nationality": "Italy"
   },
   {
-    "id": "fd-3099461",
-    "name": "Damiano Menna",
-    "team": "Ascoli",
-    "league": "Copa Italia",
-    "position": "Defensor",
-    "nationality": ""
-  },
-  {
     "id": "fd-245920",
     "name": "Don Bolsius",
     "team": "Ascoli",
@@ -3704,6 +3704,14 @@
     "nationality": "Italy"
   },
   {
+    "id": "fd-5339427",
+    "name": "Gabriele Zampardi",
+    "team": "Ascoli",
+    "league": "Copa Italia",
+    "position": "Mediocampista",
+    "nationality": ""
+  },
+  {
     "id": "fd-209870",
     "name": "Gennaro Acampora",
     "team": "Ascoli",
@@ -3733,6 +3741,14 @@
     "team": "Ascoli",
     "league": "Copa Italia",
     "position": "Mediocampista",
+    "nationality": "Italy"
+  },
+  {
+    "id": "fd-199726",
+    "name": "Lorenzo Venuti",
+    "team": "Ascoli",
+    "league": "Copa Italia",
+    "position": "Defensor",
     "nationality": "Italy"
   },
   {
@@ -4788,8 +4804,8 @@
     "name": "Jorge Castillo",
     "team": "Atlético Madrid",
     "league": "LaLiga",
-    "position": "Mediocampista",
-    "nationality": "Spain"
+    "position": "Defensor",
+    "nationality": "Uruguay"
   },
   {
     "id": "fd-354378",
@@ -4830,6 +4846,14 @@
     "league": "LaLiga",
     "position": "Mediocampista",
     "nationality": "South Korea"
+  },
+  {
+    "id": "fd-389455",
+    "name": "Marc Domenech",
+    "team": "Atlético Madrid",
+    "league": "LaLiga",
+    "position": "Delantero",
+    "nationality": "Spain"
   },
   {
     "id": "fd-332613",
@@ -5192,6 +5216,14 @@
     "nationality": "Netherlands"
   },
   {
+    "id": "fd-358555",
+    "name": "Enoch Mastoras",
+    "team": "AZ Alkmaar",
+    "league": "Europa League",
+    "position": "Mediocampista",
+    "nationality": "Netherlands"
+  },
+  {
     "id": "fd-402624",
     "name": "Hessel De Wit",
     "team": "AZ Alkmaar",
@@ -5272,11 +5304,27 @@
     "nationality": "Netherlands"
   },
   {
+    "id": "fd-416393",
+    "name": "Julian Sijbrands",
+    "team": "AZ Alkmaar",
+    "league": "Europa League",
+    "position": "Mediocampista",
+    "nationality": "Netherlands"
+  },
+  {
     "id": "fd-353365",
     "name": "Kees Smit",
     "team": "AZ Alkmaar",
     "league": "Europa League",
     "position": "Mediocampista",
+    "nationality": "Netherlands"
+  },
+  {
+    "id": "fd-411862",
+    "name": "Kevin Van Ouytsel",
+    "team": "AZ Alkmaar",
+    "league": "Europa League",
+    "position": "Defensor",
     "nationality": "Netherlands"
   },
   {
@@ -5344,6 +5392,14 @@
     "nationality": "Netherlands"
   },
   {
+    "id": "fd-403269",
+    "name": "Saviola Saffoe",
+    "team": "AZ Alkmaar",
+    "league": "Europa League",
+    "position": "Defensor",
+    "nationality": "Netherlands"
+  },
+  {
     "id": "fd-333892",
     "name": "Seiya Maikuma",
     "team": "AZ Alkmaar",
@@ -5357,6 +5413,14 @@
     "team": "AZ Alkmaar",
     "league": "Europa League",
     "position": "Mediocampista",
+    "nationality": "Netherlands"
+  },
+  {
+    "id": "fd-415003",
+    "name": "Tycho De Wit",
+    "team": "AZ Alkmaar",
+    "league": "Europa League",
+    "position": "Delantero",
     "nationality": "Netherlands"
   },
   {
@@ -5397,6 +5461,14 @@
     "team": "AZ Alkmaar",
     "league": "Europa League",
     "position": "Defensor",
+    "nationality": "Netherlands"
+  },
+  {
+    "id": "fd-367999",
+    "name": "Yoël Van Den Ban",
+    "team": "AZ Alkmaar",
+    "league": "Europa League",
+    "position": "Delantero",
     "nationality": "Netherlands"
   },
   {
@@ -6380,7 +6452,7 @@
     "name": "Alioune Sylla",
     "team": "Benevento",
     "league": "Copa Italia",
-    "position": "Delantero",
+    "position": "Arquero",
     "nationality": "Senegal"
   },
   {
@@ -6424,14 +6496,6 @@
     "nationality": "Ivory Coast"
   },
   {
-    "id": "fd-3123907",
-    "name": "Claudio Panzarino",
-    "team": "Benevento",
-    "league": "Copa Italia",
-    "position": "Defensor",
-    "nationality": ""
-  },
-  {
     "id": "fd-233087",
     "name": "David Okereke",
     "team": "Benevento",
@@ -6470,6 +6534,14 @@
     "league": "Copa Italia",
     "position": "Delantero",
     "nationality": "Italy"
+  },
+  {
+    "id": "fd-5338201",
+    "name": "Gennaro Scarpitella",
+    "team": "Benevento",
+    "league": "Copa Italia",
+    "position": "Defensor",
+    "nationality": ""
   },
   {
     "id": "fd-212448",
@@ -6605,14 +6677,6 @@
     "team": "Benevento",
     "league": "Copa Italia",
     "position": "Defensor",
-    "nationality": "Italy"
-  },
-  {
-    "id": "fd-367989",
-    "name": "Raffaele Cantisani",
-    "team": "Benevento",
-    "league": "Copa Italia",
-    "position": "Delantero",
     "nationality": "Italy"
   },
   {
@@ -6753,7 +6817,7 @@
   },
   {
     "id": "fd-338713",
-    "name": "Gabriel Indio",
+    "name": "Gabriel Índio",
     "team": "Benfica",
     "league": "Europa League",
     "position": "Defensor",
@@ -7616,6 +7680,14 @@
     "nationality": "Belgium"
   },
   {
+    "id": "fd-318238",
+    "name": "Thomas Gillier",
+    "team": "Bologna",
+    "league": "Serie A",
+    "position": "Arquero",
+    "nationality": "Chile"
+  },
+  {
     "id": "fd-276654",
     "name": "Tommaso Pobega",
     "team": "Bologna",
@@ -7646,6 +7718,14 @@
     "league": "Conference League",
     "position": "Defensor",
     "nationality": "Spain"
+  },
+  {
+    "id": "fd-280505",
+    "name": "Alessio Curci",
+    "team": "Borac Banja Luka",
+    "league": "Conference League",
+    "position": "Delantero",
+    "nationality": "Luxembourg"
   },
   {
     "id": "fd-386962",
@@ -7754,6 +7834,14 @@
   {
     "id": "fd-305410",
     "name": "Luka Juricic",
+    "team": "Borac Banja Luka",
+    "league": "Conference League",
+    "position": "Delantero",
+    "nationality": ""
+  },
+  {
+    "id": "fd-3120848",
+    "name": "Mak Morankić",
     "team": "Borac Banja Luka",
     "league": "Conference League",
     "position": "Delantero",
@@ -8120,6 +8208,14 @@
     "nationality": "Germany"
   },
   {
+    "id": "fd-410768",
+    "name": "Takato Yamamoto",
+    "team": "Borussia Dortmund",
+    "league": "Bundesliga",
+    "position": "Mediocampista",
+    "nationality": "Japan"
+  },
+  {
     "id": "fd-220714",
     "name": "Waldemar Anton",
     "team": "Borussia Dortmund",
@@ -8456,6 +8552,14 @@
     "nationality": "Scotland"
   },
   {
+    "id": "fd-417995",
+    "name": "Charlie Stevens",
+    "team": "Bournemouth",
+    "league": "Premier League",
+    "position": "Mediocampista",
+    "nationality": "Wales"
+  },
+  {
     "id": "fd-312182",
     "name": "Daniel Jebbison",
     "team": "Bournemouth",
@@ -8496,6 +8600,14 @@
     "nationality": "England"
   },
   {
+    "id": "fd-5336099",
+    "name": "Harold Ikenna William",
+    "team": "Bournemouth",
+    "league": "Premier League",
+    "position": "Defensor",
+    "nationality": ""
+  },
+  {
     "id": "fd-279155",
     "name": "James Hill",
     "team": "Bournemouth",
@@ -8510,14 +8622,6 @@
     "league": "Premier League",
     "position": "Mediocampista",
     "nationality": "Spain"
-  },
-  {
-    "id": "fd-280764",
-    "name": "Julián Araujo",
-    "team": "Bournemouth",
-    "league": "Premier League",
-    "position": "Defensor",
-    "nationality": "Mexico"
   },
   {
     "id": "fd-339797",
@@ -8558,6 +8662,14 @@
     "league": "Premier League",
     "position": "Arquero",
     "nationality": ""
+  },
+  {
+    "id": "fd-415281",
+    "name": "Malcom Dacosta",
+    "team": "Bournemouth",
+    "league": "Premier League",
+    "position": "Mediocampista",
+    "nationality": "Ecuador"
   },
   {
     "id": "fd-243364",
@@ -8630,6 +8742,14 @@
     "league": "Conference League",
     "position": "Defensor",
     "nationality": "Bosnia and Herzegovina"
+  },
+  {
+    "id": "fd-422037",
+    "name": "Afonso Sousa",
+    "team": "Braga",
+    "league": "Conference League",
+    "position": "Defensor",
+    "nationality": "Portugal"
   },
   {
     "id": "fd-340560",
@@ -8734,6 +8854,14 @@
     "league": "Conference League",
     "position": "Defensor",
     "nationality": "Sweden"
+  },
+  {
+    "id": "fd-403877",
+    "name": "João Aragão",
+    "team": "Braga",
+    "league": "Conference League",
+    "position": "Delantero",
+    "nationality": "Portugal"
   },
   {
     "id": "fd-370134",
@@ -8920,6 +9048,14 @@
     "nationality": "Denmark"
   },
   {
+    "id": "fd-361819",
+    "name": "Jesper Eikrem",
+    "team": "Brann",
+    "league": "Conference League",
+    "position": "Mediocampista",
+    "nationality": "Norway"
+  },
+  {
     "id": "fd-205582",
     "name": "Joachim Soltvedt",
     "team": "Brann",
@@ -8968,8 +9104,32 @@
     "nationality": "Norway"
   },
   {
+    "id": "fd-383883",
+    "name": "Lars Remmem",
+    "team": "Brann",
+    "league": "Conference League",
+    "position": "Mediocampista",
+    "nationality": "Norway"
+  },
+  {
     "id": "fd-282397",
     "name": "Leo Cornic",
+    "team": "Brann",
+    "league": "Conference League",
+    "position": "Defensor",
+    "nationality": "Norway"
+  },
+  {
+    "id": "fd-320656",
+    "name": "Markus Haaland",
+    "team": "Brann",
+    "league": "Conference League",
+    "position": "Mediocampista",
+    "nationality": "Norway"
+  },
+  {
+    "id": "fd-380957",
+    "name": "Martin Hellan",
     "team": "Brann",
     "league": "Conference League",
     "position": "Defensor",
@@ -9070,14 +9230,6 @@
     "league": "Conference League",
     "position": "Defensor",
     "nationality": "Norway"
-  },
-  {
-    "id": "fd-369878",
-    "name": "Tom Bramel",
-    "team": "Brann",
-    "league": "Conference League",
-    "position": "Arquero",
-    "nationality": "Netherlands"
   },
   {
     "id": "fd-5334152",
@@ -9221,6 +9373,14 @@
     "team": "Brentford",
     "league": "Premier League",
     "position": "Mediocampista",
+    "nationality": "England"
+  },
+  {
+    "id": "fd-408469",
+    "name": "Joshua Stephenson",
+    "team": "Brentford",
+    "league": "Premier League",
+    "position": "Defensor",
     "nationality": "England"
   },
   {
@@ -9380,8 +9540,8 @@
     "name": "Evan Ferguson",
     "team": "Brighton",
     "league": "Premier League",
-    "position": "Mediocampista",
-    "nationality": "Scotland"
+    "position": "Delantero",
+    "nationality": "Republic of Ireland"
   },
   {
     "id": "fd-308402",
@@ -9566,6 +9726,14 @@
     "league": "Premier League",
     "position": "Arquero",
     "nationality": "Australia"
+  },
+  {
+    "id": "fd-401431",
+    "name": "Tate Ferdinand",
+    "team": "Brighton",
+    "league": "Premier League",
+    "position": "Defensor",
+    "nationality": "England"
   },
   {
     "id": "fd-248761",
@@ -10288,6 +10456,30 @@
     "nationality": "Italy"
   },
   {
+    "id": "fd-5338464",
+    "name": "Kevin Moie",
+    "team": "Catania",
+    "league": "Copa Italia",
+    "position": "Delantero",
+    "nationality": ""
+  },
+  {
+    "id": "fd-5338465",
+    "name": "Leonardo Parisi",
+    "team": "Catania",
+    "league": "Copa Italia",
+    "position": "Mediocampista",
+    "nationality": ""
+  },
+  {
+    "id": "fd-5338463",
+    "name": "Marco Costanzo",
+    "team": "Catania",
+    "league": "Copa Italia",
+    "position": "Mediocampista",
+    "nationality": ""
+  },
+  {
     "id": "fd-158469",
     "name": "Marco Perrotta",
     "team": "Catania",
@@ -10446,14 +10638,6 @@
     "league": "Copa Italia",
     "position": "Defensor",
     "nationality": "Algeria"
-  },
-  {
-    "id": "fd-388799",
-    "name": "Federico Cassa",
-    "team": "Catanzaro",
-    "league": "Copa Italia",
-    "position": "Mediocampista",
-    "nationality": "Italy"
   },
   {
     "id": "fd-185463",
@@ -10886,6 +11070,14 @@
     "league": "LaLiga",
     "position": "Defensor",
     "nationality": "Senegal"
+  },
+  {
+    "id": "fd-386167",
+    "name": "Aldrine Kibet",
+    "team": "Celta Vigo",
+    "league": "LaLiga",
+    "position": "Mediocampista",
+    "nationality": "Kenya"
   },
   {
     "id": "fd-240235",
@@ -11336,6 +11528,14 @@
     "nationality": "Germany"
   },
   {
+    "id": "fd-285949",
+    "name": "Odin Holm",
+    "team": "Celtic",
+    "league": "Europa League",
+    "position": "Mediocampista",
+    "nationality": "Norway"
+  },
+  {
     "id": "fd-297751",
     "name": "Oliver Sørensen",
     "team": "Celtic",
@@ -11448,6 +11648,14 @@
     "nationality": "Albania"
   },
   {
+    "id": "fd-5336046",
+    "name": "David Marini",
+    "team": "Cesena",
+    "league": "Copa Italia",
+    "position": "Defensor",
+    "nationality": ""
+  },
+  {
     "id": "fd-210113",
     "name": "Dimitri Bisoli",
     "team": "Cesena",
@@ -11486,6 +11694,14 @@
     "league": "Copa Italia",
     "position": "Delantero",
     "nationality": "Italy"
+  },
+  {
+    "id": "fd-5336523",
+    "name": "Gabriele Ricci",
+    "team": "Cesena",
+    "league": "Copa Italia",
+    "position": "Delantero",
+    "nationality": ""
   },
   {
     "id": "fd-251775",
@@ -11656,6 +11872,14 @@
     "nationality": ""
   },
   {
+    "id": "fd-5339431",
+    "name": "Tommaso Casadei",
+    "team": "Cesena",
+    "league": "Copa Italia",
+    "position": "Defensor",
+    "nationality": ""
+  },
+  {
     "id": "fd-3129540",
     "name": "Tommaso Mazzi",
     "team": "Cesena",
@@ -11686,6 +11910,14 @@
     "league": "Premier League",
     "position": "Defensor",
     "nationality": "Argentina"
+  },
+  {
+    "id": "fd-401213",
+    "name": "Chizaram Ezenwata",
+    "team": "Chelsea",
+    "league": "Premier League",
+    "position": "Delantero",
+    "nationality": "England"
   },
   {
     "id": "fd-296395",
@@ -11782,6 +12014,14 @@
     "league": "Premier League",
     "position": "Defensor",
     "nationality": "England"
+  },
+  {
+    "id": "fd-358746",
+    "name": "Kendry Páez",
+    "team": "Chelsea",
+    "league": "Premier League",
+    "position": "Mediocampista",
+    "nationality": "Ecuador"
   },
   {
     "id": "fd-296410",
@@ -12112,6 +12352,14 @@
     "nationality": "Belgium"
   },
   {
+    "id": "fd-403931",
+    "name": "Naïm Amengai",
+    "team": "Club Brujas",
+    "league": "Champions League",
+    "position": "Mediocampista",
+    "nationality": "Belgium"
+  },
+  {
     "id": "fd-335201",
     "name": "Nicolo Tresoldi",
     "team": "Club Brujas",
@@ -12238,6 +12486,14 @@
     "league": "Serie A",
     "position": "Defensor",
     "nationality": "Italy"
+  },
+  {
+    "id": "fd-3099485",
+    "name": "Ettore Broggian",
+    "team": "Como",
+    "league": "Serie A",
+    "position": "Delantero",
+    "nationality": ""
   },
   {
     "id": "fd-5330604",
@@ -12400,6 +12656,14 @@
     "nationality": "Argentina"
   },
   {
+    "id": "fd-422244",
+    "name": "Riccardo Cassano",
+    "team": "Como",
+    "league": "Serie A",
+    "position": "Mediocampista",
+    "nationality": "Italy"
+  },
+  {
     "id": "fd-108662",
     "name": "Robert Sánchez",
     "team": "Como",
@@ -12468,7 +12732,7 @@
     "name": "Ben Wilson",
     "team": "Coventry City",
     "league": "Premier League",
-    "position": "Mediocampista",
+    "position": "Arquero",
     "nationality": "England"
   },
   {
@@ -13316,8 +13580,8 @@
     "name": "Facundo Rodríguez",
     "team": "CSKA Sofia",
     "league": "Conference League",
-    "position": "Defensor",
-    "nationality": "Argentina"
+    "position": "Delantero",
+    "nationality": "Uruguay"
   },
   {
     "id": "fd-343364",
@@ -13632,14 +13896,6 @@
     "nationality": "Germany"
   },
   {
-    "id": "fd-323759",
-    "name": "Meldin Dreskovic",
-    "team": "Darmstadt",
-    "league": "DFB-Pokal",
-    "position": "Defensor",
-    "nationality": "Montenegro"
-  },
-  {
     "id": "fd-307264",
     "name": "Merveille Papela",
     "team": "Darmstadt",
@@ -13942,6 +14198,14 @@
     "league": "LaLiga",
     "position": "Mediocampista",
     "nationality": "Spain"
+  },
+  {
+    "id": "fd-3119347",
+    "name": "Xabi Campos Pinilla",
+    "team": "Deportivo La Coruña",
+    "league": "LaLiga",
+    "position": "Defensor",
+    "nationality": ""
   },
   {
     "id": "fd-157568",
@@ -15440,14 +15704,6 @@
     "nationality": "Türkiye"
   },
   {
-    "id": "fd-208275",
-    "name": "Sven Konig",
-    "team": "Eintracht Trier",
-    "league": "DFB-Pokal",
-    "position": "Mediocampista",
-    "nationality": ""
-  },
-  {
     "id": "fd-376055",
     "name": "Tim Corsten",
     "team": "Eintracht Trier",
@@ -15518,6 +15774,14 @@
     "league": "LaLiga",
     "position": "Delantero",
     "nationality": ""
+  },
+  {
+    "id": "fd-176808",
+    "name": "Axel Werner",
+    "team": "Elche",
+    "league": "LaLiga",
+    "position": "Arquero",
+    "nationality": "Argentina"
   },
   {
     "id": "fd-267530",
@@ -15610,6 +15874,14 @@
   {
     "id": "fd-259916",
     "name": "José Antonio Morente",
+    "team": "Elche",
+    "league": "LaLiga",
+    "position": "Delantero",
+    "nationality": "Spain"
+  },
+  {
+    "id": "fd-412171",
+    "name": "Juan Piera",
     "team": "Elche",
     "league": "LaLiga",
     "position": "Delantero",
@@ -15736,14 +16008,6 @@
     "nationality": "Italy"
   },
   {
-    "id": "fd-409281",
-    "name": "Danilo Busiello",
-    "team": "Empoli",
-    "league": "Copa Italia",
-    "position": "Mediocampista",
-    "nationality": "Italy"
-  },
-  {
     "id": "fd-397218",
     "name": "Dawid Bembnista",
     "team": "Empoli",
@@ -15757,6 +16021,14 @@
     "team": "Empoli",
     "league": "Copa Italia",
     "position": "Defensor",
+    "nationality": ""
+  },
+  {
+    "id": "fd-5338211",
+    "name": "Diego Pisani",
+    "team": "Empoli",
+    "league": "Copa Italia",
+    "position": "Mediocampista",
     "nationality": ""
   },
   {
@@ -15830,6 +16102,14 @@
     "league": "Copa Italia",
     "position": "Mediocampista",
     "nationality": "Spain"
+  },
+  {
+    "id": "fd-5336048",
+    "name": "Gianmarco Angiolini",
+    "team": "Empoli",
+    "league": "Copa Italia",
+    "position": "Mediocampista",
+    "nationality": ""
   },
   {
     "id": "fd-352547",
@@ -16080,14 +16360,6 @@
     "nationality": ""
   },
   {
-    "id": "fd-174617",
-    "name": "Jonas Hofmann",
-    "team": "Energie Cottbus",
-    "league": "DFB-Pokal",
-    "position": "Mediocampista",
-    "nationality": "Germany"
-  },
-  {
     "id": "fd-291965",
     "name": "Julian Guttau",
     "team": "Energie Cottbus",
@@ -16190,6 +16462,14 @@
     "league": "DFB-Pokal",
     "position": "Delantero",
     "nationality": "Germany"
+  },
+  {
+    "id": "fd-5337914",
+    "name": "Phil Heidrich",
+    "team": "Energie Cottbus",
+    "league": "DFB-Pokal",
+    "position": "Delantero",
+    "nationality": ""
   },
   {
     "id": "fd-291908",
@@ -17128,6 +17408,14 @@
     "nationality": ""
   },
   {
+    "id": "fd-3134345",
+    "name": "Abdul Lamin Daramy",
+    "team": "FC København",
+    "league": "Conference League",
+    "position": "Delantero",
+    "nationality": ""
+  },
+  {
     "id": "fd-385889",
     "name": "Ákos Markgráf",
     "team": "FC København",
@@ -17190,6 +17478,14 @@
     "league": "Conference League",
     "position": "Delantero",
     "nationality": "Cameroon"
+  },
+  {
+    "id": "fd-417998",
+    "name": "Graham Ankamafio",
+    "team": "FC København",
+    "league": "Conference League",
+    "position": "Defensor",
+    "nationality": "Denmark"
   },
   {
     "id": "fd-386054",
@@ -17422,6 +17718,14 @@
     "league": "DFB-Pokal",
     "position": "Defensor",
     "nationality": "Germany"
+  },
+  {
+    "id": "fd-408875",
+    "name": "Felipe Obradovich",
+    "team": "FC Nürnberg",
+    "league": "DFB-Pokal",
+    "position": "Mediocampista",
+    "nationality": "Argentina"
   },
   {
     "id": "fd-287600",
@@ -17812,8 +18116,8 @@
     "name": "Ousman Touray",
     "team": "FC Phönix Lübeck",
     "league": "DFB-Pokal",
-    "position": "Mediocampista",
-    "nationality": "USA"
+    "position": "Delantero",
+    "nationality": "Gambia"
   },
   {
     "id": "fd-3098262",
@@ -17832,12 +18136,36 @@
     "nationality": "Luxembourg"
   },
   {
+    "id": "fd-422255",
+    "name": "Adnan Fettahoglu",
+    "team": "Fenerbahçe",
+    "league": "Champions League",
+    "position": "Mediocampista",
+    "nationality": "Türkiye"
+  },
+  {
     "id": "fd-416476",
     "name": "Alaettin Ekici",
     "team": "Fenerbahçe",
     "league": "Champions League",
     "position": "Delantero",
     "nationality": "Türkiye"
+  },
+  {
+    "id": "fd-404647",
+    "name": "Ali Demirbilek",
+    "team": "Fenerbahçe",
+    "league": "Champions League",
+    "position": "Delantero",
+    "nationality": "Türkiye"
+  },
+  {
+    "id": "fd-370414",
+    "name": "Amara Diouf",
+    "team": "Fenerbahçe",
+    "league": "Champions League",
+    "position": "Delantero",
+    "nationality": "Senegal"
   },
   {
     "id": "fd-320982",
@@ -17853,6 +18181,14 @@
     "team": "Fenerbahçe",
     "league": "Champions League",
     "position": "Mediocampista",
+    "nationality": "Türkiye"
+  },
+  {
+    "id": "fd-399781",
+    "name": "Çagri Balta",
+    "team": "Fenerbahçe",
+    "league": "Champions League",
+    "position": "Delantero",
     "nationality": "Türkiye"
   },
   {
@@ -17952,14 +18288,6 @@
     "nationality": "Türkiye"
   },
   {
-    "id": "fd-261302",
-    "name": "Mert Yandas",
-    "team": "Fenerbahçe",
-    "league": "Champions League",
-    "position": "Mediocampista",
-    "nationality": "Türkiye"
-  },
-  {
     "id": "fd-175195",
     "name": "Milan Skriniar",
     "team": "Fenerbahçe",
@@ -18022,6 +18350,14 @@
     "league": "Champions League",
     "position": "Delantero",
     "nationality": "Türkiye"
+  },
+  {
+    "id": "fd-5339084",
+    "name": "Ömer Yiğit Tiryakigil",
+    "team": "Fenerbahçe",
+    "league": "Champions League",
+    "position": "Defensor",
+    "nationality": ""
   },
   {
     "id": "fd-139437",
@@ -18556,7 +18892,7 @@
     "name": "Theodoris Deligiannidis",
     "team": "Feyenoord",
     "league": "Champions League",
-    "position": "Mediocampista",
+    "position": "Delantero",
     "nationality": ""
   },
   {
@@ -18581,6 +18917,14 @@
     "team": "Feyenoord",
     "league": "Champions League",
     "position": "Defensor",
+    "nationality": ""
+  },
+  {
+    "id": "fd-5338400",
+    "name": "Tim Haksteeg",
+    "team": "Feyenoord",
+    "league": "Champions League",
+    "position": "Arquero",
     "nationality": ""
   },
   {
@@ -18728,12 +19072,20 @@
     "nationality": "Argentina"
   },
   {
+    "id": "fd-309471",
+    "name": "Gino Infantino",
+    "team": "Fiorentina",
+    "league": "Serie A",
+    "position": "Mediocampista",
+    "nationality": "Argentina"
+  },
+  {
     "id": "fd-139008",
-    "name": "Joao Victor",
+    "name": "João Mário",
     "team": "Fiorentina",
     "league": "Serie A",
     "position": "Defensor",
-    "nationality": "Brazil"
+    "nationality": "Portugal"
   },
   {
     "id": "fd-164581",
@@ -18814,6 +19166,14 @@
     "league": "Serie A",
     "position": "Defensor",
     "nationality": "Romania"
+  },
+  {
+    "id": "fd-3097232",
+    "name": "Robert-Daniel Corduneanu",
+    "team": "Fiorentina",
+    "league": "Serie A",
+    "position": "Defensor",
+    "nationality": ""
   },
   {
     "id": "fd-421785",
@@ -18902,6 +19262,14 @@
     "league": "Champions League",
     "position": "Defensor",
     "nationality": "Norway"
+  },
+  {
+    "id": "fd-388856",
+    "name": "Gift Sunday",
+    "team": "FK Bodø/Glimt",
+    "league": "Champions League",
+    "position": "Delantero",
+    "nationality": "Nigeria"
   },
   {
     "id": "fd-176883",
@@ -19096,6 +19464,14 @@
     "nationality": "Norway"
   },
   {
+    "id": "fd-330238",
+    "name": "Samuel Burakovsky",
+    "team": "FK Bodø/Glimt",
+    "league": "Champions League",
+    "position": "Delantero",
+    "nationality": "Sweden"
+  },
+  {
     "id": "fd-303740",
     "name": "Sondre Auklend",
     "team": "FK Bodø/Glimt",
@@ -19106,6 +19482,14 @@
   {
     "id": "fd-208353",
     "name": "Sondre Brunstad Fet",
+    "team": "FK Bodø/Glimt",
+    "league": "Champions League",
+    "position": "Mediocampista",
+    "nationality": "Norway"
+  },
+  {
+    "id": "fd-382799",
+    "name": "Syver Skeide",
     "team": "FK Bodø/Glimt",
     "league": "Champions League",
     "position": "Mediocampista",
@@ -19154,6 +19538,14 @@
   {
     "id": "fd-422059",
     "name": "Adlan Nurgaliev",
+    "team": "FK Kairat",
+    "league": "Conference League",
+    "position": "Defensor",
+    "nationality": "Kazakhstan"
+  },
+  {
+    "id": "fd-422051",
+    "name": "Akezhan Kalikulov",
     "team": "FK Kairat",
     "league": "Conference League",
     "position": "Defensor",
@@ -19238,6 +19630,14 @@
     "league": "Conference League",
     "position": "Mediocampista",
     "nationality": "Portugal"
+  },
+  {
+    "id": "fd-406969",
+    "name": "Ildar Mendygaliev",
+    "team": "FK Kairat",
+    "league": "Conference League",
+    "position": "Arquero",
+    "nationality": "Kazakhstan"
   },
   {
     "id": "fd-405661",
@@ -19336,6 +19736,22 @@
     "nationality": "Kazakhstan"
   },
   {
+    "id": "fd-404943",
+    "name": "Ramazan Bagdat",
+    "team": "FK Kairat",
+    "league": "Conference League",
+    "position": "Delantero",
+    "nationality": "Kazakhstan"
+  },
+  {
+    "id": "fd-278477",
+    "name": "Ramazan Karimov",
+    "team": "FK Kairat",
+    "league": "Conference League",
+    "position": "Mediocampista",
+    "nationality": "Kazakhstan"
+  },
+  {
     "id": "fd-406973",
     "name": "Sherkhan Kalmurza",
     "team": "FK Kairat",
@@ -19349,6 +19765,14 @@
     "team": "FK Kairat",
     "league": "Conference League",
     "position": "Mediocampista",
+    "nationality": "Kazakhstan"
+  },
+  {
+    "id": "fd-369995",
+    "name": "Sultan Askarov",
+    "team": "FK Kairat",
+    "league": "Conference League",
+    "position": "Defensor",
     "nationality": "Kazakhstan"
   },
   {
@@ -19454,6 +19878,14 @@
     "league": "Bundesliga",
     "position": "Delantero",
     "nationality": "Japan"
+  },
+  {
+    "id": "fd-381471",
+    "name": "Louey Farhat",
+    "team": "Freiburg",
+    "league": "Bundesliga",
+    "position": "Mediocampista",
+    "nationality": "Tunisia"
   },
   {
     "id": "fd-238525",
@@ -19632,6 +20064,14 @@
     "nationality": "Ivory Coast"
   },
   {
+    "id": "fd-409605",
+    "name": "Damar Dixon",
+    "team": "Frosinone",
+    "league": "Serie A",
+    "position": "Delantero",
+    "nationality": "Canada"
+  },
+  {
     "id": "fd-335061",
     "name": "Daniel Birligea",
     "team": "Frosinone",
@@ -19776,6 +20216,14 @@
     "nationality": "Italy"
   },
   {
+    "id": "fd-303670",
+    "name": "Paulos Abraham",
+    "team": "Frosinone",
+    "league": "Serie A",
+    "position": "Delantero",
+    "nationality": "Sweden"
+  },
+  {
     "id": "fd-238296",
     "name": "Romano Schmid",
     "team": "Frosinone",
@@ -19856,14 +20304,6 @@
     "nationality": "Germany"
   },
   {
-    "id": "fd-376050",
-    "name": "Bradley Slade",
-    "team": "Fulham",
-    "league": "Premier League",
-    "position": "Defensor",
-    "nationality": "England"
-  },
-  {
     "id": "fd-263110",
     "name": "Calvin Bassey",
     "team": "Fulham",
@@ -19885,6 +20325,14 @@
     "team": "Fulham",
     "league": "Premier League",
     "position": "Mediocampista",
+    "nationality": "England"
+  },
+  {
+    "id": "fd-127035",
+    "name": "Dan Casey",
+    "team": "Fulham",
+    "league": "Premier League",
+    "position": "Defensor",
     "nationality": "England"
   },
   {
@@ -20013,7 +20461,7 @@
     "team": "Fulham",
     "league": "Premier League",
     "position": "Delantero",
-    "nationality": "Brazil"
+    "nationality": "Uruguay"
   },
   {
     "id": "fd-241328",
@@ -20118,6 +20566,22 @@
     "league": "Champions League",
     "position": "Delantero",
     "nationality": "Argentina"
+  },
+  {
+    "id": "fd-235940",
+    "name": "Carlos Cuesta",
+    "team": "Galatasaray SK",
+    "league": "Champions League",
+    "position": "Defensor",
+    "nationality": "Colombia"
+  },
+  {
+    "id": "fd-416236",
+    "name": "Cihan Akgün",
+    "team": "Galatasaray SK",
+    "league": "Champions League",
+    "position": "Defensor",
+    "nationality": "Türkiye"
   },
   {
     "id": "fd-197105",
@@ -20326,6 +20790,14 @@
     "league": "Champions League",
     "position": "Delantero",
     "nationality": "Türkiye"
+  },
+  {
+    "id": "fd-3102519",
+    "name": "Yusuf Sivaslıoğlu",
+    "team": "Galatasaray SK",
+    "league": "Champions League",
+    "position": "Defensor",
+    "nationality": ""
   },
   {
     "id": "fd-364138",
@@ -20698,6 +21170,14 @@
   {
     "id": "fd-297220",
     "name": "Lorenzo Colombo",
+    "team": "Genoa",
+    "league": "Serie A",
+    "position": "Delantero",
+    "nationality": "Italy"
+  },
+  {
+    "id": "fd-282564",
+    "name": "Lorenzo Lucca",
     "team": "Genoa",
     "league": "Serie A",
     "position": "Delantero",
@@ -21080,6 +21560,14 @@
     "nationality": ""
   },
   {
+    "id": "fd-410548",
+    "name": "Preben Blondeel",
+    "team": "Gent",
+    "league": "Conference League",
+    "position": "Defensor",
+    "nationality": "Belgium"
+  },
+  {
     "id": "fd-240517",
     "name": "Siebe van der Heyden",
     "team": "Gent",
@@ -21118,6 +21606,14 @@
     "league": "LaLiga",
     "position": "Defensor",
     "nationality": "Morocco"
+  },
+  {
+    "id": "fd-417541",
+    "name": "Adrián Riquelme",
+    "team": "Getafe",
+    "league": "LaLiga",
+    "position": "Mediocampista",
+    "nationality": "Spain"
   },
   {
     "id": "fd-383912",
@@ -21744,6 +22240,14 @@
     "nationality": ""
   },
   {
+    "id": "fd-3130125",
+    "name": "Anthony Raymond",
+    "team": "Hajduk Split",
+    "league": "Conference League",
+    "position": "Mediocampista",
+    "nationality": ""
+  },
+  {
     "id": "fd-324192",
     "name": "Carlos Martín",
     "team": "Hajduk Split",
@@ -21905,10 +22409,10 @@
   },
   {
     "id": "fd-347559",
-    "name": "Roko Brajkovic",
+    "name": "Roko Brajković",
     "team": "Hajduk Split",
     "league": "Conference League",
-    "position": "Delantero",
+    "position": "Mediocampista",
     "nationality": "Croatia"
   },
   {
@@ -21926,6 +22430,14 @@
     "league": "Conference League",
     "position": "Defensor",
     "nationality": "Kosovo"
+  },
+  {
+    "id": "fd-3130122",
+    "name": "Sebastijan Kajtazi",
+    "team": "Hajduk Split",
+    "league": "Conference League",
+    "position": "Mediocampista",
+    "nationality": ""
   },
   {
     "id": "fd-363661",
@@ -22448,6 +22960,14 @@
     "nationality": "Germany"
   },
   {
+    "id": "fd-3141562",
+    "name": "Camillo Lehmkuhl",
+    "team": "Hannover 96",
+    "league": "DFB-Pokal",
+    "position": "Mediocampista",
+    "nationality": ""
+  },
+  {
     "id": "fd-237432",
     "name": "Emir Sahiti",
     "team": "Hannover 96",
@@ -22782,14 +23302,6 @@
     "league": "DFB-Pokal",
     "position": "Defensor",
     "nationality": "Germany"
-  },
-  {
-    "id": "fd-378195",
-    "name": "Jaaso Jantunen",
-    "team": "Hansa Rostock",
-    "league": "DFB-Pokal",
-    "position": "Arquero",
-    "nationality": "Finland"
   },
   {
     "id": "fd-319417",
@@ -23758,6 +24270,14 @@
     "league": "DFB-Pokal",
     "position": "Arquero",
     "nationality": ""
+  },
+  {
+    "id": "fd-386589",
+    "name": "Filip Milojevic",
+    "team": "Heidenheim",
+    "league": "DFB-Pokal",
+    "position": "Mediocampista",
+    "nationality": "Austria"
   },
   {
     "id": "fd-334262",
@@ -24804,7 +25324,7 @@
     "name": "Jonas Therkelsen",
     "team": "Holstein Kiel",
     "league": "DFB-Pokal",
-    "position": "Defensor",
+    "position": "Mediocampista",
     "nationality": "Norway"
   },
   {
@@ -24936,6 +25456,14 @@
     "nationality": "Germany"
   },
   {
+    "id": "fd-3116969",
+    "name": "Toralf Friedrich Wilhelm Heiko Hense",
+    "team": "Holstein Kiel",
+    "league": "DFB-Pokal",
+    "position": "Delantero",
+    "nationality": ""
+  },
+  {
     "id": "fd-239750",
     "name": "Abdülkadir Ömür",
     "team": "Hull City",
@@ -24950,6 +25478,14 @@
     "league": "Premier League",
     "position": "Arquero",
     "nationality": "England"
+  },
+  {
+    "id": "fd-5339539",
+    "name": "Ben Robinson",
+    "team": "Hull City",
+    "league": "Premier League",
+    "position": "Defensor",
+    "nationality": ""
   },
   {
     "id": "fd-311173",
@@ -25106,6 +25642,14 @@
   {
     "id": "fd-192929",
     "name": "Matt Targett",
+    "team": "Hull City",
+    "league": "Premier League",
+    "position": "Defensor",
+    "nationality": "England"
+  },
+  {
+    "id": "fd-291172",
+    "name": "Matty Jacob",
     "team": "Hull City",
     "league": "Premier League",
     "position": "Defensor",
@@ -25288,6 +25832,14 @@
     "nationality": "Georgia"
   },
   {
+    "id": "fd-385846",
+    "name": "Giorgi Gogsadze",
+    "team": "Iberia 1999",
+    "league": "Conference League",
+    "position": "Defensor",
+    "nationality": "Georgia"
+  },
+  {
     "id": "fd-322014",
     "name": "Giorgi Kobuladze",
     "team": "Iberia 1999",
@@ -25298,14 +25850,6 @@
   {
     "id": "fd-405659",
     "name": "Giorgi Kukalia",
-    "team": "Iberia 1999",
-    "league": "Conference League",
-    "position": "Mediocampista",
-    "nationality": "Georgia"
-  },
-  {
-    "id": "fd-258932",
-    "name": "Giorgi Kutsia",
     "team": "Iberia 1999",
     "league": "Conference League",
     "position": "Mediocampista",
@@ -25408,14 +25952,6 @@
     "nationality": ""
   },
   {
-    "id": "fd-336951",
-    "name": "Sebastián Figueredo",
-    "team": "Iberia 1999",
-    "league": "Conference League",
-    "position": "Defensor",
-    "nationality": "Uruguay"
-  },
-  {
     "id": "fd-3093843",
     "name": "Shotiko Tsamalashvili",
     "team": "Iberia 1999",
@@ -25464,14 +26000,6 @@
     "nationality": "Luxembourg"
   },
   {
-    "id": "fd-405500",
-    "name": "Vakho Bedoshvili",
-    "team": "Iberia 1999",
-    "league": "Conference League",
-    "position": "Delantero",
-    "nationality": "Georgia"
-  },
-  {
     "id": "fd-3093406",
     "name": "Zviad Natchkebia",
     "team": "Iberia 1999",
@@ -25497,11 +26025,11 @@
   },
   {
     "id": "fd-112048",
-    "name": "Álex Sánchez",
+    "name": "Álex Rodríguez",
     "team": "Inter Club d'Escaldes",
     "league": "Conference League",
-    "position": "Defensor",
-    "nationality": "Spain"
+    "position": "Arquero",
+    "nationality": "Panama"
   },
   {
     "id": "fd-343289",
@@ -25574,6 +26102,14 @@
     "league": "Conference League",
     "position": "Delantero",
     "nationality": "Andorra"
+  },
+  {
+    "id": "fd-5336746",
+    "name": "Jan Ribo Cereza",
+    "team": "Inter Club d'Escaldes",
+    "league": "Conference League",
+    "position": "Delantero",
+    "nationality": ""
   },
   {
     "id": "fd-300342",
@@ -25976,6 +26512,14 @@
     "nationality": "Italy"
   },
   {
+    "id": "fd-337972",
+    "name": "Valentin Carboni",
+    "team": "Inter Milan",
+    "league": "Serie A",
+    "position": "Delantero",
+    "nationality": "Argentina"
+  },
+  {
     "id": "fd-266660",
     "name": "Yann Bisseck",
     "team": "Inter Milan",
@@ -26022,6 +26566,14 @@
     "league": "Premier League",
     "position": "Defensor",
     "nationality": "France"
+  },
+  {
+    "id": "fd-238192",
+    "name": "Chiedozie Ogbene",
+    "team": "Ipswich Town",
+    "league": "Premier League",
+    "position": "Delantero",
+    "nationality": "Republic of Ireland"
   },
   {
     "id": "fd-168746",
@@ -26116,7 +26668,7 @@
     "name": "Jack Clarke",
     "team": "Ipswich Town",
     "league": "Premier League",
-    "position": "Mediocampista",
+    "position": "Delantero",
     "nationality": "England"
   },
   {
@@ -26124,7 +26676,7 @@
     "name": "Jack Taylor",
     "team": "Ipswich Town",
     "league": "Premier League",
-    "position": "Defensor",
+    "position": "Mediocampista",
     "nationality": "England"
   },
   {
@@ -26206,6 +26758,14 @@
     "league": "Premier League",
     "position": "Delantero",
     "nationality": "Norway"
+  },
+  {
+    "id": "fd-355078",
+    "name": "Tudor Mendel-Idowu",
+    "team": "Ipswich Town",
+    "league": "Premier League",
+    "position": "Delantero",
+    "nationality": "England"
   },
   {
     "id": "fd-261598",
@@ -26454,6 +27014,14 @@
     "league": "Conference League",
     "position": "Delantero",
     "nationality": "Cameroon"
+  },
+  {
+    "id": "fd-305999",
+    "name": "Samuel Lavrincik",
+    "team": "Jablonec",
+    "league": "Conference League",
+    "position": "Mediocampista",
+    "nationality": "Slovakia"
   },
   {
     "id": "fd-280810",
@@ -26792,6 +27360,14 @@
     "nationality": "Italy"
   },
   {
+    "id": "fd-5338202",
+    "name": "Alessio Sorace",
+    "team": "Juve Stabia",
+    "league": "Copa Italia",
+    "position": "Delantero",
+    "nationality": ""
+  },
+  {
     "id": "fd-362420",
     "name": "Ante Vukovic",
     "team": "Juve Stabia",
@@ -27022,6 +27598,14 @@
     "league": "Copa Italia",
     "position": "Defensor",
     "nationality": "Italy"
+  },
+  {
+    "id": "fd-194072",
+    "name": "Abner",
+    "team": "Juventus",
+    "league": "Serie A",
+    "position": "Mediocampista",
+    "nationality": "Brazil"
   },
   {
     "id": "fd-308029",
@@ -27680,14 +28264,6 @@
     "nationality": "Germany"
   },
   {
-    "id": "fd-381471",
-    "name": "Louey Farhat",
-    "team": "Karlsruher SC",
-    "league": "DFB-Pokal",
-    "position": "Mediocampista",
-    "nationality": "Tunisia"
-  },
-  {
     "id": "fd-158940",
     "name": "Marcel Franke",
     "team": "Karlsruher SC",
@@ -27764,7 +28340,7 @@
     "name": "Sebastian Jung",
     "team": "Karlsruher SC",
     "league": "DFB-Pokal",
-    "position": "Arquero",
+    "position": "Defensor",
     "nationality": "Germany"
   },
   {
@@ -27840,6 +28416,14 @@
     "nationality": "Lithuania"
   },
   {
+    "id": "fd-322431",
+    "name": "Ernestas Burdzilauskas",
+    "team": "Kauno Žalgiris",
+    "league": "Conference League",
+    "position": "Mediocampista",
+    "nationality": "Lithuania"
+  },
+  {
     "id": "fd-170222",
     "name": "Fabien Ourega",
     "team": "Kauno Žalgiris",
@@ -27880,6 +28464,14 @@
     "nationality": "Lithuania"
   },
   {
+    "id": "fd-275861",
+    "name": "Haris Kadric",
+    "team": "Kauno Žalgiris",
+    "league": "Conference League",
+    "position": "Delantero",
+    "nationality": "Slovenia"
+  },
+  {
     "id": "fd-194779",
     "name": "Ivan Fiolic",
     "team": "Kauno Žalgiris",
@@ -27902,6 +28494,14 @@
     "league": "Conference League",
     "position": "Defensor",
     "nationality": "Martinique"
+  },
+  {
+    "id": "fd-405949",
+    "name": "Jurgis Miksiunas",
+    "team": "Kauno Žalgiris",
+    "league": "Conference League",
+    "position": "Arquero",
+    "nationality": "Lithuania"
   },
   {
     "id": "fd-269497",
@@ -27992,6 +28592,14 @@
     "nationality": ""
   },
   {
+    "id": "fd-368063",
+    "name": "Tomas Stelmokas",
+    "team": "Kauno Žalgiris",
+    "league": "Conference League",
+    "position": "Delantero",
+    "nationality": "Lithuania"
+  },
+  {
     "id": "fd-175221",
     "name": "Tomas Svedkauskas",
     "team": "Kauno Žalgiris",
@@ -28054,6 +28662,14 @@
     "league": "Bundesliga",
     "position": "Defensor",
     "nationality": "Croatia"
+  },
+  {
+    "id": "fd-357685",
+    "name": "Elias-Geoffrey Bakatukanda",
+    "team": "Köln",
+    "league": "Bundesliga",
+    "position": "Defensor",
+    "nationality": "Germany"
   },
   {
     "id": "fd-209595",
@@ -28144,6 +28760,14 @@
     "nationality": "Germany"
   },
   {
+    "id": "fd-3099648",
+    "name": "Luis Magnus Stapelmann",
+    "team": "Köln",
+    "league": "Bundesliga",
+    "position": "Defensor",
+    "nationality": ""
+  },
+  {
     "id": "fd-222477",
     "name": "Luka Lochoshvili",
     "team": "Köln",
@@ -28198,6 +28822,14 @@
     "league": "Bundesliga",
     "position": "Delantero",
     "nationality": "England"
+  },
+  {
+    "id": "fd-3114410",
+    "name": "Nilas Kossi Henriksen Yacubi",
+    "team": "Köln",
+    "league": "Bundesliga",
+    "position": "Delantero",
+    "nationality": ""
   },
   {
     "id": "fd-403528",
@@ -28728,12 +29360,12 @@
     "nationality": "Spain"
   },
   {
-    "id": "fd-259984",
-    "name": "Jorge Cruz",
+    "id": "fd-5339186",
+    "name": "Jorge Cruz Suárez",
     "team": "Las Palmas",
     "league": "Copa del Rey",
-    "position": "Defensor",
-    "nationality": "El Salvador"
+    "position": "Delantero",
+    "nationality": ""
   },
   {
     "id": "fd-136272",
@@ -29030,6 +29662,14 @@
     "league": "Champions League",
     "position": "Delantero",
     "nationality": "Canada"
+  },
+  {
+    "id": "fd-3106084",
+    "name": "Paul Krapf",
+    "team": "LASK Linz",
+    "league": "Champions League",
+    "position": "Delantero",
+    "nationality": ""
   },
   {
     "id": "fd-378037",
@@ -29464,6 +30104,14 @@
     "nationality": "Germany"
   },
   {
+    "id": "fd-332018",
+    "name": "Jasper Samooja",
+    "team": "Lecce",
+    "league": "Serie A",
+    "position": "Arquero",
+    "nationality": "Finland"
+  },
+  {
     "id": "fd-307893",
     "name": "Joel Monteiro",
     "team": "Lecce",
@@ -29524,7 +30172,7 @@
     "name": "Mohamed Kaba",
     "team": "Lecce",
     "league": "Serie A",
-    "position": "Delantero",
+    "position": "Mediocampista",
     "nationality": "France"
   },
   {
@@ -29756,8 +30404,8 @@
     "name": "Luis Palma",
     "team": "Lech Poznań",
     "league": "Europa League",
-    "position": "Mediocampista",
-    "nationality": "Honduras"
+    "position": "Defensor",
+    "nationality": "Paraguay"
   },
   {
     "id": "fd-222728",
@@ -30142,6 +30790,14 @@
     "league": "Copa del Rey",
     "position": "Delantero",
     "nationality": "Spain"
+  },
+  {
+    "id": "fd-3099572",
+    "name": "Alfred Gøthler",
+    "team": "Leganés",
+    "league": "Copa del Rey",
+    "position": "Delantero",
+    "nationality": ""
   },
   {
     "id": "fd-154446",
@@ -31021,7 +31677,7 @@
     "team": "Levante",
     "league": "LaLiga",
     "position": "Defensor",
-    "nationality": "Spain"
+    "nationality": "Argentina"
   },
   {
     "id": "fd-3129331",
@@ -31088,6 +31744,14 @@
     "nationality": "Spain"
   },
   {
+    "id": "fd-414294",
+    "name": "Pablo Rosón",
+    "team": "Levante",
+    "league": "LaLiga",
+    "position": "Mediocampista",
+    "nationality": "Spain"
+  },
+  {
     "id": "fd-384985",
     "name": "Paco Cortés",
     "team": "Levante",
@@ -31117,7 +31781,7 @@
     "team": "Levante",
     "league": "LaLiga",
     "position": "Delantero",
-    "nationality": "Argentina"
+    "nationality": "Uruguay"
   },
   {
     "id": "fd-203680",
@@ -31196,7 +31860,7 @@
     "name": "Christian Makoun",
     "team": "Levski Sofia",
     "league": "Europa League",
-    "position": "Mediocampista",
+    "position": "Defensor",
     "nationality": "Venezuela"
   },
   {
@@ -31320,14 +31984,6 @@
     "nationality": "Bulgaria"
   },
   {
-    "id": "fd-237652",
-    "name": "Petko Hristov",
-    "team": "Levski Sofia",
-    "league": "Europa League",
-    "position": "Defensor",
-    "nationality": "Bulgaria"
-  },
-  {
     "id": "fd-149692",
     "name": "Radoslav Kirilov",
     "team": "Levski Sofia",
@@ -31350,6 +32006,14 @@
     "league": "Europa League",
     "position": "Mediocampista",
     "nationality": "Portugal"
+  },
+  {
+    "id": "fd-346687",
+    "name": "Stipe Vulikic",
+    "team": "Levski Sofia",
+    "league": "Europa League",
+    "position": "Defensor",
+    "nationality": "Croatia"
   },
   {
     "id": "fd-405700",
@@ -31454,6 +32118,14 @@
     "league": "Champions League",
     "position": "Delantero",
     "nationality": "Morocco"
+  },
+  {
+    "id": "fd-310476",
+    "name": "Ignacio Miramon",
+    "team": "Lille",
+    "league": "Champions League",
+    "position": "Mediocampista",
+    "nationality": "Argentina"
   },
   {
     "id": "fd-393321",
@@ -31600,6 +32272,14 @@
     "nationality": "France"
   },
   {
+    "id": "fd-416570",
+    "name": "Angelos Chaminta",
+    "team": "Lillestrøm",
+    "league": "Europa League",
+    "position": "Delantero",
+    "nationality": "Norway"
+  },
+  {
     "id": "fd-3138999",
     "name": "Betim Hasanaj",
     "team": "Lillestrøm",
@@ -31640,14 +32320,6 @@
     "nationality": "Norway"
   },
   {
-    "id": "fd-357025",
-    "name": "Filip Ottosson",
-    "team": "Lillestrøm",
-    "league": "Europa League",
-    "position": "Mediocampista",
-    "nationality": "Sweden"
-  },
-  {
     "id": "fd-416573",
     "name": "Filip Reshane",
     "team": "Lillestrøm",
@@ -31685,6 +32357,14 @@
     "team": "Lillestrøm",
     "league": "Europa League",
     "position": "Delantero",
+    "nationality": "Norway"
+  },
+  {
+    "id": "fd-397252",
+    "name": "Harald Woxen",
+    "team": "Lillestrøm",
+    "league": "Europa League",
+    "position": "Mediocampista",
     "nationality": "Norway"
   },
   {
@@ -31742,6 +32422,14 @@
     "league": "Europa League",
     "position": "Mediocampista",
     "nationality": "Sweden"
+  },
+  {
+    "id": "fd-389702",
+    "name": "Markus Wähler",
+    "team": "Lillestrøm",
+    "league": "Europa League",
+    "position": "Delantero",
+    "nationality": "Norway"
   },
   {
     "id": "fd-235504",
@@ -31806,6 +32494,14 @@
     "league": "Europa League",
     "position": "Delantero",
     "nationality": "Norway"
+  },
+  {
+    "id": "fd-416556",
+    "name": "Tochukwu Ogboji",
+    "team": "Lillestrøm",
+    "league": "Europa League",
+    "position": "Defensor",
+    "nationality": "Nigeria"
   },
   {
     "id": "fd-255219",
@@ -32088,6 +32784,14 @@
     "nationality": "Northern Ireland"
   },
   {
+    "id": "fd-398380",
+    "name": "Djylian N'Guessan",
+    "team": "Liverpool",
+    "league": "Premier League",
+    "position": "Delantero",
+    "nationality": "France"
+  },
+  {
     "id": "fd-257206",
     "name": "Dominik Szoboszlai",
     "team": "Liverpool",
@@ -32264,6 +32968,14 @@
     "nationality": "Netherlands"
   },
   {
+    "id": "fd-414255",
+    "name": "Talla Ndiaye",
+    "team": "Liverpool",
+    "league": "Premier League",
+    "position": "Defensor",
+    "nationality": "Senegal"
+  },
+  {
     "id": "fd-356075",
     "name": "Trey Nyoni",
     "team": "Liverpool",
@@ -32310,6 +33022,14 @@
     "league": "Premier League",
     "position": "Defensor",
     "nationality": "Spain"
+  },
+  {
+    "id": "fd-395778",
+    "name": "Will Wright",
+    "team": "Liverpool",
+    "league": "Premier League",
+    "position": "Delantero",
+    "nationality": "England"
   },
   {
     "id": "fd-315387",
@@ -32534,6 +33254,14 @@
     "league": "Conference League",
     "position": "Defensor",
     "nationality": "Italy"
+  },
+  {
+    "id": "fd-407575",
+    "name": "Nicola Gamba",
+    "team": "Lugano",
+    "league": "Conference League",
+    "position": "Defensor",
+    "nationality": "Switzerland"
   },
   {
     "id": "fd-3099101",
@@ -32992,6 +33720,14 @@
     "nationality": "Morocco"
   },
   {
+    "id": "fd-5338399",
+    "name": "Adrián López Molina",
+    "team": "Málaga",
+    "league": "LaLiga",
+    "position": "Delantero",
+    "nationality": ""
+  },
+  {
     "id": "fd-373542",
     "name": "Adrián Niño",
     "team": "Málaga",
@@ -33277,14 +34013,6 @@
     "team": "Mallorca",
     "league": "Copa del Rey",
     "position": "Delantero",
-    "nationality": "Spain"
-  },
-  {
-    "id": "fd-172998",
-    "name": "Alberto Moreno",
-    "team": "Mallorca",
-    "league": "Copa del Rey",
-    "position": "Defensor",
     "nationality": "Spain"
   },
   {
@@ -33864,6 +34592,14 @@
     "nationality": "England"
   },
   {
+    "id": "fd-381057",
+    "name": "Jim Thwaites",
+    "team": "Manchester United",
+    "league": "Premier League",
+    "position": "Mediocampista",
+    "nationality": "England"
+  },
+  {
     "id": "fd-276327",
     "name": "Joshua Zirkzee",
     "team": "Manchester United",
@@ -33968,6 +34704,14 @@
     "nationality": "Denmark"
   },
   {
+    "id": "fd-397133",
+    "name": "Reece Munro",
+    "team": "Manchester United",
+    "league": "Premier League",
+    "position": "Defensor",
+    "nationality": "England"
+  },
+  {
     "id": "fd-301425",
     "name": "Senne Lammens",
     "team": "Manchester United",
@@ -34032,14 +34776,6 @@
     "nationality": "Italy"
   },
   {
-    "id": "fd-3127965",
-    "name": "Badr Bayou",
-    "team": "Mantova",
-    "league": "Copa Italia",
-    "position": "Delantero",
-    "nationality": ""
-  },
-  {
     "id": "fd-364410",
     "name": "Bodin Tomasevic",
     "team": "Mantova",
@@ -34094,6 +34830,14 @@
     "league": "Copa Italia",
     "position": "Defensor",
     "nationality": "France"
+  },
+  {
+    "id": "fd-388799",
+    "name": "Federico Cassa",
+    "team": "Mantova",
+    "league": "Copa Italia",
+    "position": "Mediocampista",
+    "nationality": "Italy"
   },
   {
     "id": "fd-377848",
@@ -34392,6 +35136,14 @@
     "nationality": "Germany"
   },
   {
+    "id": "fd-387918",
+    "name": "Liam Selin",
+    "team": "Midtjylland",
+    "league": "Conference League",
+    "position": "Arquero",
+    "nationality": "Sweden"
+  },
+  {
     "id": "fd-239004",
     "name": "Mads Bech Sørensen",
     "team": "Midtjylland",
@@ -34476,8 +35228,8 @@
     "name": "Pedro Bravo",
     "team": "Midtjylland",
     "league": "Conference League",
-    "position": "Arquero",
-    "nationality": "Argentina"
+    "position": "Mediocampista",
+    "nationality": "Colombia"
   },
   {
     "id": "fd-192660",
@@ -34544,12 +35296,12 @@
     "nationality": "Sweden"
   },
   {
-    "id": "fd-282562",
-    "name": "Ali Youssef",
+    "id": "fd-418337",
+    "name": "Amar Dzevlan",
     "team": "Mjällby",
     "league": "Conference League",
-    "position": "Delantero",
-    "nationality": "Tunisia"
+    "position": "Arquero",
+    "nationality": "Sweden"
   },
   {
     "id": "fd-306289",
@@ -34600,6 +35352,22 @@
     "nationality": "USA"
   },
   {
+    "id": "fd-418340",
+    "name": "Ibrahim Adewale",
+    "team": "Mjällby",
+    "league": "Conference League",
+    "position": "Delantero",
+    "nationality": "Nigeria"
+  },
+  {
+    "id": "fd-381492",
+    "name": "Isaac Johnson",
+    "team": "Mjällby",
+    "league": "Conference League",
+    "position": "Mediocampista",
+    "nationality": "Sweden"
+  },
+  {
     "id": "fd-389427",
     "name": "Isak Andersen",
     "team": "Mjällby",
@@ -34632,6 +35400,22 @@
     "nationality": "Sweden"
   },
   {
+    "id": "fd-366069",
+    "name": "Kimmen Nennesson",
+    "team": "Mjällby",
+    "league": "Conference League",
+    "position": "Mediocampista",
+    "nationality": "Sweden"
+  },
+  {
+    "id": "fd-366593",
+    "name": "Liam Svensson",
+    "team": "Mjällby",
+    "league": "Conference League",
+    "position": "Defensor",
+    "nationality": "Sweden"
+  },
+  {
     "id": "fd-317238",
     "name": "Ludvig Svanberg",
     "team": "Mjällby",
@@ -34654,6 +35438,14 @@
     "league": "Conference League",
     "position": "Mediocampista",
     "nationality": "Denmark"
+  },
+  {
+    "id": "fd-286818",
+    "name": "Manasse Kusu",
+    "team": "Mjällby",
+    "league": "Conference League",
+    "position": "Mediocampista",
+    "nationality": "Sweden"
   },
   {
     "id": "fd-399510",
@@ -35124,8 +35916,8 @@
     "name": "Demba Thiam",
     "team": "Monza",
     "league": "Serie A",
-    "position": "Defensor",
-    "nationality": "France"
+    "position": "Arquero",
+    "nationality": "Senegal"
   },
   {
     "id": "fd-362776",
@@ -35704,14 +36496,6 @@
     "nationality": "Italy"
   },
   {
-    "id": "fd-282564",
-    "name": "Lorenzo Lucca",
-    "team": "Napoli",
-    "league": "Serie A",
-    "position": "Delantero",
-    "nationality": "Italy"
-  },
-  {
     "id": "fd-367690",
     "name": "Luca Marianucci",
     "team": "Napoli",
@@ -35756,7 +36540,7 @@
     "name": "Nikita Melnyk",
     "team": "Napoli",
     "league": "Serie A",
-    "position": "Mediocampista",
+    "position": "Defensor",
     "nationality": ""
   },
   {
@@ -35846,6 +36630,14 @@
     "league": "Europa League",
     "position": "Delantero",
     "nationality": "Netherlands"
+  },
+  {
+    "id": "fd-5337614",
+    "name": "Bashan Leeon Enoh",
+    "team": "NEC",
+    "league": "Europa League",
+    "position": "Mediocampista",
+    "nationality": ""
   },
   {
     "id": "fd-140350",
@@ -35952,6 +36744,14 @@
     "nationality": "Netherlands"
   },
   {
+    "id": "fd-5337615",
+    "name": "Joseph Enoh",
+    "team": "NEC",
+    "league": "Europa League",
+    "position": "Mediocampista",
+    "nationality": ""
+  },
+  {
     "id": "fd-250529",
     "name": "Kaj Sierhuis",
     "team": "NEC",
@@ -36024,6 +36824,14 @@
     "nationality": "Netherlands"
   },
   {
+    "id": "fd-5337613",
+    "name": "Tinashe De Nkinki De Betue",
+    "team": "NEC",
+    "league": "Europa League",
+    "position": "Delantero",
+    "nationality": ""
+  },
+  {
     "id": "fd-116893",
     "name": "Tjaronn Chery",
     "team": "NEC",
@@ -36054,6 +36862,14 @@
     "league": "Europa League",
     "position": "Defensor",
     "nationality": "Netherlands"
+  },
+  {
+    "id": "fd-3129126",
+    "name": "Afner Bernardinho Cá",
+    "team": "Newcastle",
+    "league": "Premier League",
+    "position": "Delantero",
+    "nationality": ""
   },
   {
     "id": "fd-396630",
@@ -36164,8 +36980,8 @@
     "name": "Lewis Hall",
     "team": "Newcastle",
     "league": "Premier League",
-    "position": "Defensor",
-    "nationality": "England"
+    "position": "Mediocampista",
+    "nationality": "Scotland"
   },
   {
     "id": "fd-349078",
@@ -36568,6 +37384,14 @@
     "nationality": "New Zealand"
   },
   {
+    "id": "fd-334756",
+    "name": "Cuiabano",
+    "team": "Nott. Forest",
+    "league": "Premier League",
+    "position": "Defensor",
+    "nationality": "Brazil"
+  },
+  {
     "id": "fd-275842",
     "name": "Dan Ndoye",
     "team": "Nott. Forest",
@@ -36581,7 +37405,15 @@
     "team": "Nott. Forest",
     "league": "Premier League",
     "position": "Defensor",
-    "nationality": "Spain"
+    "nationality": "Colombia"
+  },
+  {
+    "id": "fd-413887",
+    "name": "Grady Mcdonnell",
+    "team": "Nott. Forest",
+    "league": "Premier League",
+    "position": "Mediocampista",
+    "nationality": ""
   },
   {
     "id": "fd-213718",
@@ -37440,6 +38272,14 @@
     "nationality": "Denmark"
   },
   {
+    "id": "fd-303794",
+    "name": "Matt Turner",
+    "team": "Olympique Lyon",
+    "league": "Europa League",
+    "position": "Arquero",
+    "nationality": "USA"
+  },
+  {
     "id": "fd-403421",
     "name": "Matthias Da Silva",
     "team": "Olympique Lyon",
@@ -37864,11 +38704,27 @@
     "nationality": ""
   },
   {
+    "id": "fd-5336515",
+    "name": "Emanuele Melato",
+    "team": "Padova",
+    "league": "Copa Italia",
+    "position": "Arquero",
+    "nationality": ""
+  },
+  {
     "id": "fd-300982",
     "name": "Emanuele Zuelli",
     "team": "Padova",
     "league": "Copa Italia",
     "position": "Mediocampista",
+    "nationality": "Italy"
+  },
+  {
+    "id": "fd-421764",
+    "name": "Emiliano Lo Biundo",
+    "team": "Padova",
+    "league": "Copa Italia",
+    "position": "Delantero",
     "nationality": "Italy"
   },
   {
@@ -37964,7 +38820,7 @@
     "name": "Luca Moro",
     "team": "Padova",
     "league": "Copa Italia",
-    "position": "Arquero",
+    "position": "Delantero",
     "nationality": "Italy"
   },
   {
@@ -38488,6 +39344,14 @@
     "nationality": ""
   },
   {
+    "id": "fd-238804",
+    "name": "Landry Dimata",
+    "team": "Pafos FC",
+    "league": "Conference League",
+    "position": "Delantero",
+    "nationality": "Belgium"
+  },
+  {
     "id": "fd-333936",
     "name": "Lelê",
     "team": "Pafos FC",
@@ -38832,6 +39696,14 @@
     "nationality": ""
   },
   {
+    "id": "fd-5337094",
+    "name": "Samuele Lentini",
+    "team": "Palermo",
+    "league": "Copa Italia",
+    "position": "Defensor",
+    "nationality": ""
+  },
+  {
     "id": "fd-260197",
     "name": "Tommaso Augello",
     "team": "Palermo",
@@ -39080,6 +39952,14 @@
     "nationality": "Greece"
   },
   {
+    "id": "fd-5335301",
+    "name": "Stavros Ioannou",
+    "team": "Panathinaikos",
+    "league": "Conference League",
+    "position": "Mediocampista",
+    "nationality": ""
+  },
+  {
     "id": "fd-141443",
     "name": "Stefan de Vrij",
     "team": "Panathinaikos",
@@ -39176,6 +40056,14 @@
     "nationality": "France"
   },
   {
+    "id": "fd-419457",
+    "name": "Bendri Dunga",
+    "team": "PAOK",
+    "league": "Super League Greece",
+    "position": "Defensor",
+    "nationality": "Greece"
+  },
+  {
     "id": "fd-251924",
     "name": "Cherif Ndiaye",
     "team": "PAOK",
@@ -39254,6 +40142,14 @@
     "league": "Super League Greece",
     "position": "Mediocampista",
     "nationality": "Greece"
+  },
+  {
+    "id": "fd-5339187",
+    "name": "Efstathios Beleris",
+    "team": "PAOK",
+    "league": "Super League Greece",
+    "position": "Arquero",
+    "nationality": ""
   },
   {
     "id": "fd-228342",
@@ -39648,6 +40544,14 @@
     "nationality": ""
   },
   {
+    "id": "fd-3121651",
+    "name": "Axel Koukaba",
+    "team": "Paris Saint-Germain",
+    "league": "Champions League",
+    "position": "Defensor",
+    "nationality": ""
+  },
+  {
     "id": "fd-403981",
     "name": "David Boly",
     "team": "Paris Saint-Germain",
@@ -40008,6 +40912,14 @@
     "nationality": "Argentina"
   },
   {
+    "id": "fd-422971",
+    "name": "Ludovico Varali",
+    "team": "Parma",
+    "league": "Serie A",
+    "position": "Defensor",
+    "nationality": "Italy"
+  },
+  {
     "id": "fd-316609",
     "name": "Mandela Keita",
     "team": "Parma",
@@ -40044,8 +40956,8 @@
     "name": "Ousmane Diallo",
     "team": "Parma",
     "league": "Serie A",
-    "position": "Defensor",
-    "nationality": "Mali"
+    "position": "Delantero",
+    "nationality": "Spain"
   },
   {
     "id": "fd-253569",
@@ -40150,6 +41062,14 @@
     "league": "Copa Italia",
     "position": "Defensor",
     "nationality": "Switzerland"
+  },
+  {
+    "id": "fd-253395",
+    "name": "Elia Giani",
+    "team": "Pisa",
+    "league": "Copa Italia",
+    "position": "Delantero",
+    "nationality": "Italy"
   },
   {
     "id": "fd-357855",
@@ -40264,6 +41184,14 @@
     "nationality": "Algeria"
   },
   {
+    "id": "fd-5339432",
+    "name": "Niccolo Minisini",
+    "team": "Pisa",
+    "league": "Copa Italia",
+    "position": "Defensor",
+    "nationality": ""
+  },
+  {
     "id": "fd-345782",
     "name": "Omar Correia",
     "team": "Pisa",
@@ -40320,6 +41248,14 @@
     "nationality": "Italy"
   },
   {
+    "id": "fd-5339434",
+    "name": "Thomas Sebastiano",
+    "team": "Pisa",
+    "league": "Copa Italia",
+    "position": "Arquero",
+    "nationality": ""
+  },
+  {
     "id": "fd-291045",
     "name": "Tomás Esteves",
     "team": "Pisa",
@@ -40342,6 +41278,14 @@
     "league": "Copa Italia",
     "position": "Delantero",
     "nationality": "Italy"
+  },
+  {
+    "id": "fd-5339433",
+    "name": "Umberto Landucci",
+    "team": "Pisa",
+    "league": "Copa Italia",
+    "position": "Delantero",
+    "nationality": ""
   },
   {
     "id": "fd-307601",
@@ -40590,6 +41534,14 @@
     "league": "Champions League",
     "position": "Mediocampista",
     "nationality": "Portugal"
+  },
+  {
+    "id": "fd-361299",
+    "name": "Tomas Perez",
+    "team": "Porto",
+    "league": "Champions League",
+    "position": "Delantero",
+    "nationality": "Argentina"
   },
   {
     "id": "fd-332687",
@@ -42884,7 +43836,7 @@
     "name": "Alexis Ciria",
     "team": "Real Madrid",
     "league": "LaLiga",
-    "position": "Mediocampista",
+    "position": "Delantero",
     "nationality": ""
   },
   {
@@ -42902,6 +43854,14 @@
     "league": "LaLiga",
     "position": "Arquero",
     "nationality": "Ukraine"
+  },
+  {
+    "id": "fd-418384",
+    "name": "Ángel Carvajal",
+    "team": "Real Madrid",
+    "league": "LaLiga",
+    "position": "Delantero",
+    "nationality": "Chile"
   },
   {
     "id": "fd-169438",
@@ -43094,6 +44054,14 @@
     "league": "LaLiga",
     "position": "Delantero",
     "nationality": "Spain"
+  },
+  {
+    "id": "fd-384575",
+    "name": "Oscar Naasei Oppong",
+    "team": "Real Madrid",
+    "league": "LaLiga",
+    "position": "Defensor",
+    "nationality": "Ghana"
   },
   {
     "id": "fd-388338",
@@ -43416,6 +44384,14 @@
     "nationality": "Japan"
   },
   {
+    "id": "fd-409481",
+    "name": "Theo Folgado",
+    "team": "Real Sociedad",
+    "league": "LaLiga",
+    "position": "Arquero",
+    "nationality": "Spain"
+  },
+  {
     "id": "fd-312011",
     "name": "Unai Marrero",
     "team": "Real Sociedad",
@@ -43494,6 +44470,14 @@
     "league": "Copa del Rey",
     "position": "Mediocampista",
     "nationality": "Spain"
+  },
+  {
+    "id": "fd-3125554",
+    "name": "Daniel Tejero Casado",
+    "team": "Real Valladolid",
+    "league": "Copa del Rey",
+    "position": "Arquero",
+    "nationality": ""
   },
   {
     "id": "fd-347433",
@@ -43876,7 +44860,7 @@
     "name": "Lassina Traoré",
     "team": "Red Bull Salzburg",
     "league": "Europa League",
-    "position": "Defensor",
+    "position": "Delantero",
     "nationality": "Burkina Faso"
   },
   {
@@ -44328,6 +45312,14 @@
     "nationality": "France"
   },
   {
+    "id": "fd-5336096",
+    "name": "Florian Truffert",
+    "team": "Rennes",
+    "league": "Europa League",
+    "position": "Mediocampista",
+    "nationality": ""
+  },
+  {
     "id": "fd-401410",
     "name": "Gonçalo Oliveira",
     "team": "Rennes",
@@ -44384,6 +45376,14 @@
     "nationality": "France"
   },
   {
+    "id": "fd-5338401",
+    "name": "Melvin Jambry",
+    "team": "Rennes",
+    "league": "Europa League",
+    "position": "Delantero",
+    "nationality": ""
+  },
+  {
     "id": "fd-257489",
     "name": "Mousa Al-Tamari",
     "team": "Rennes",
@@ -44398,6 +45398,14 @@
     "league": "Europa League",
     "position": "Arquero",
     "nationality": "France"
+  },
+  {
+    "id": "fd-5336098",
+    "name": "Noé Le Page",
+    "team": "Rennes",
+    "league": "Europa League",
+    "position": "Arquero",
+    "nationality": ""
   },
   {
     "id": "fd-190806",
@@ -44416,12 +45424,28 @@
     "nationality": "France"
   },
   {
+    "id": "fd-5336097",
+    "name": "Ruben Cédric Maurice Lomet",
+    "team": "Rennes",
+    "league": "Europa League",
+    "position": "Defensor",
+    "nationality": ""
+  },
+  {
     "id": "fd-243844",
     "name": "Sebastian Szymanski",
     "team": "Rennes",
     "league": "Europa League",
     "position": "Mediocampista",
     "nationality": "Poland"
+  },
+  {
+    "id": "fd-422964",
+    "name": "Thâo Mouapa Mwa Meuraillo",
+    "team": "Rennes",
+    "league": "Europa League",
+    "position": "Arquero",
+    "nationality": "France"
   },
   {
     "id": "fd-207136",
@@ -44446,14 +45470,6 @@
     "league": "Conference League",
     "position": "Delantero",
     "nationality": "Nigeria"
-  },
-  {
-    "id": "fd-359217",
-    "name": "Abner",
-    "team": "Riga",
-    "league": "Conference League",
-    "position": "Defensor",
-    "nationality": "Brazil"
   },
   {
     "id": "fd-401329",
@@ -44584,6 +45600,22 @@
     "nationality": ""
   },
   {
+    "id": "fd-3099330",
+    "name": "Johnson Kabagambe",
+    "team": "Riga",
+    "league": "Conference League",
+    "position": "Delantero",
+    "nationality": ""
+  },
+  {
+    "id": "fd-351189",
+    "name": "Juan Christian",
+    "team": "Riga",
+    "league": "Conference League",
+    "position": "Delantero",
+    "nationality": "Brazil"
+  },
+  {
     "id": "fd-405965",
     "name": "Karl Wassom",
     "team": "Riga",
@@ -44613,6 +45645,14 @@
     "team": "Riga",
     "league": "Conference League",
     "position": "Arquero",
+    "nationality": "Latvia"
+  },
+  {
+    "id": "fd-392297",
+    "name": "Maksims Semesko",
+    "team": "Riga",
+    "league": "Conference League",
+    "position": "Defensor",
     "nationality": "Latvia"
   },
   {
@@ -44742,6 +45782,14 @@
     "league": "Conference League",
     "position": "Delantero",
     "nationality": "Portugal"
+  },
+  {
+    "id": "fd-385920",
+    "name": "Tomass Mickevics",
+    "team": "Riga",
+    "league": "Conference League",
+    "position": "Mediocampista",
+    "nationality": "Latvia"
   },
   {
     "id": "fd-3116873",
@@ -45176,6 +46224,14 @@
     "nationality": "Croatia"
   },
   {
+    "id": "fd-376846",
+    "name": "Paul Pöpperl",
+    "team": "Rot-Weiss Essen",
+    "league": "DFB-Pokal",
+    "position": "Mediocampista",
+    "nationality": "Germany"
+  },
+  {
     "id": "fd-5323773",
     "name": "Rami Malaeb",
     "team": "Rot-Weiss Essen",
@@ -45272,6 +46328,14 @@
     "nationality": "Belgium"
   },
   {
+    "id": "fd-5339531",
+    "name": "Don-Emmanuel Leonard Lomami",
+    "team": "Royale Union Saint-Gilloise",
+    "league": "Europa League",
+    "position": "Delantero",
+    "nationality": ""
+  },
+  {
     "id": "fd-363516",
     "name": "Dylan Aquino",
     "team": "Royale Union Saint-Gilloise",
@@ -45348,8 +46412,8 @@
     "name": "Kevin Rodríguez",
     "team": "Royale Union Saint-Gilloise",
     "league": "Europa League",
-    "position": "Delantero",
-    "nationality": "Ecuador"
+    "position": "Defensor",
+    "nationality": "Uruguay"
   },
   {
     "id": "fd-306031",
@@ -45374,6 +46438,14 @@
     "league": "Europa League",
     "position": "Delantero",
     "nationality": "Germany"
+  },
+  {
+    "id": "fd-5336100",
+    "name": "Mathis Johan Roete",
+    "team": "Royale Union Saint-Gilloise",
+    "league": "Europa League",
+    "position": "Arquero",
+    "nationality": ""
   },
   {
     "id": "fd-275833",
@@ -45437,7 +46509,7 @@
     "team": "Royale Union Saint-Gilloise",
     "league": "Europa League",
     "position": "Delantero",
-    "nationality": "Guinea"
+    "nationality": "Belgium"
   },
   {
     "id": "fd-316278",
@@ -45632,12 +46704,20 @@
     "nationality": "Germany"
   },
   {
+    "id": "fd-368315",
+    "name": "Noël Atom",
+    "team": "Saarbrücken",
+    "league": "DFB-Pokal",
+    "position": "Defensor",
+    "nationality": "Germany"
+  },
+  {
     "id": "fd-122430",
     "name": "Patrick Schmidt",
     "team": "Saarbrücken",
     "league": "DFB-Pokal",
     "position": "Delantero",
-    "nationality": "Austria"
+    "nationality": "Germany"
   },
   {
     "id": "fd-252194",
@@ -46176,14 +47256,6 @@
     "nationality": ""
   },
   {
-    "id": "fd-167727",
-    "name": "Jordan Ferri",
-    "team": "Sampdoria",
-    "league": "Copa Italia",
-    "position": "Mediocampista",
-    "nationality": "France"
-  },
-  {
     "id": "fd-409636",
     "name": "Karim Diop",
     "team": "Sampdoria",
@@ -46340,8 +47412,8 @@
     "name": "Tobias Lauritsen",
     "team": "Sampdoria",
     "league": "Copa Italia",
-    "position": "Delantero",
-    "nationality": "Norway"
+    "position": "Mediocampista",
+    "nationality": "Denmark"
   },
   {
     "id": "fd-225555",
@@ -46398,6 +47470,14 @@
     "league": "Serie A",
     "position": "Defensor",
     "nationality": "Netherlands"
+  },
+  {
+    "id": "fd-415198",
+    "name": "Christian Frangella",
+    "team": "Sassuolo",
+    "league": "Serie A",
+    "position": "Mediocampista",
+    "nationality": "Italy"
   },
   {
     "id": "fd-330259",
@@ -46689,7 +47769,7 @@
   },
   {
     "id": "fd-366370",
-    "name": "Jano Horst",
+    "name": "Jano Ter Horst",
     "team": "SC Paderborn 07",
     "league": "Bundesliga",
     "position": "Defensor",
@@ -47216,6 +48296,14 @@
     "nationality": "Germany"
   },
   {
+    "id": "fd-365638",
+    "name": "Henry Obermeyer",
+    "team": "SC Verl 1924",
+    "league": "DFB-Pokal",
+    "position": "Mediocampista",
+    "nationality": "Germany"
+  },
+  {
     "id": "fd-402964",
     "name": "Janne Berner",
     "team": "SC Verl 1924",
@@ -47488,6 +48576,14 @@
     "nationality": "Germany"
   },
   {
+    "id": "fd-387473",
+    "name": "Luca Podlech",
+    "team": "Schalke 04",
+    "league": "Bundesliga",
+    "position": "Arquero",
+    "nationality": "Germany"
+  },
+  {
     "id": "fd-414334",
     "name": "Luca Vozar",
     "team": "Schalke 04",
@@ -47510,6 +48606,14 @@
     "league": "Bundesliga",
     "position": "Defensor",
     "nationality": "Türkiye"
+  },
+  {
+    "id": "fd-414521",
+    "name": "Mika Khadr",
+    "team": "Schalke 04",
+    "league": "Bundesliga",
+    "position": "Defensor",
+    "nationality": "Germany"
   },
   {
     "id": "fd-40791",
@@ -47785,7 +48889,7 @@
   },
   {
     "id": "fd-5335050",
-    "name": "Adrián Francisco Pérez Monreal",
+    "name": "Adrián Pérez",
     "team": "Sevilla",
     "league": "LaLiga",
     "position": "Delantero",
@@ -47904,6 +49008,14 @@
     "nationality": "Spain"
   },
   {
+    "id": "fd-3133661",
+    "name": "Jesús Acuña Míguez",
+    "team": "Sevilla",
+    "league": "LaLiga",
+    "position": "Mediocampista",
+    "nationality": ""
+  },
+  {
     "id": "fd-5324162",
     "name": "Jesús Cruz Morales",
     "team": "Sevilla",
@@ -47977,7 +49089,7 @@
   },
   {
     "id": "fd-5334099",
-    "name": "Marc Scuri Martí",
+    "name": "Marc Scuri",
     "team": "Sevilla",
     "league": "LaLiga",
     "position": "Delantero",
@@ -48384,12 +49496,28 @@
     "nationality": "Brazil"
   },
   {
+    "id": "fd-370126",
+    "name": "Ivan Losenko",
+    "team": "Shakhtar Donetsk",
+    "league": "Champions League",
+    "position": "Mediocampista",
+    "nationality": "Ukraine"
+  },
+  {
     "id": "fd-361432",
     "name": "Kauã Elias",
     "team": "Shakhtar Donetsk",
     "league": "Champions League",
     "position": "Delantero",
     "nationality": "Brazil"
+  },
+  {
+    "id": "fd-319411",
+    "name": "Khusrav Toirov",
+    "team": "Shakhtar Donetsk",
+    "league": "Champions League",
+    "position": "Mediocampista",
+    "nationality": "Tajikistan"
   },
   {
     "id": "fd-323228",
@@ -48404,7 +49532,7 @@
     "name": "Lassina Traoré",
     "team": "Shakhtar Donetsk",
     "league": "Champions League",
-    "position": "Defensor",
+    "position": "Delantero",
     "nationality": "Burkina Faso"
   },
   {
@@ -48632,6 +49760,14 @@
     "nationality": "Japan"
   },
   {
+    "id": "fd-5337617",
+    "name": "Matice Vandegaer",
+    "team": "Sint-Truiden",
+    "league": "Conference League",
+    "position": "Delantero",
+    "nationality": ""
+  },
+  {
     "id": "fd-346680",
     "name": "Matt Lendfers",
     "team": "Sint-Truiden",
@@ -48832,6 +49968,14 @@
     "nationality": "Czechia"
   },
   {
+    "id": "fd-358298",
+    "name": "Denis Halinsky",
+    "team": "SK Slavia Praha",
+    "league": "Champions League",
+    "position": "Defensor",
+    "nationality": "Czechia"
+  },
+  {
     "id": "fd-413940",
     "name": "Eliás Piták",
     "team": "SK Slavia Praha",
@@ -48846,6 +49990,14 @@
     "league": "Champions League",
     "position": "Mediocampista",
     "nationality": ""
+  },
+  {
+    "id": "fd-417930",
+    "name": "Hamidou Kante",
+    "team": "SK Slavia Praha",
+    "league": "Champions League",
+    "position": "Defensor",
+    "nationality": "Senegal"
   },
   {
     "id": "fd-271265",
@@ -48960,6 +50112,14 @@
     "nationality": "Ukraine"
   },
   {
+    "id": "fd-378989",
+    "name": "Neil Glossoa",
+    "team": "SK Slavia Praha",
+    "league": "Champions League",
+    "position": "Defensor",
+    "nationality": "France"
+  },
+  {
     "id": "fd-159130",
     "name": "Ondrej Kolar",
     "team": "SK Slavia Praha",
@@ -49062,14 +50222,6 @@
     "league": "Champions League",
     "position": "Delantero",
     "nationality": ""
-  },
-  {
-    "id": "fd-312584",
-    "name": "Adam Griger",
-    "team": "Slovan Bratislava",
-    "league": "Champions League",
-    "position": "Delantero",
-    "nationality": "Slovakia"
   },
   {
     "id": "fd-401989",
@@ -49360,8 +50512,8 @@
     "nationality": "Armenia"
   },
   {
-    "id": "fd-107542",
-    "name": "Alex McCarthy",
+    "id": "fd-236015",
+    "name": "Aaron Ramsdale",
     "team": "Southampton",
     "league": "FA Cup",
     "position": "Arquero",
@@ -49373,14 +50525,6 @@
     "team": "Southampton",
     "league": "FA Cup",
     "position": "Mediocampista",
-    "nationality": "England"
-  },
-  {
-    "id": "fd-293347",
-    "name": "Cameron Archer",
-    "team": "Southampton",
-    "league": "FA Cup",
-    "position": "Delantero",
     "nationality": "England"
   },
   {
@@ -49416,20 +50560,12 @@
     "nationality": "Israel"
   },
   {
-    "id": "fd-408891",
-    "name": "Dylan Moody",
+    "id": "fd-346910",
+    "name": "Divin Mubama",
     "team": "Southampton",
     "league": "FA Cup",
-    "position": "Arquero",
+    "position": "Delantero",
     "nationality": "England"
-  },
-  {
-    "id": "fd-329755",
-    "name": "Elias Jelert",
-    "team": "Southampton",
-    "league": "FA Cup",
-    "position": "Defensor",
-    "nationality": "Denmark"
   },
   {
     "id": "fd-251631",
@@ -49456,19 +50592,19 @@
     "nationality": "England"
   },
   {
-    "id": "fd-152475",
-    "name": "Jack Stephens",
-    "team": "Southampton",
-    "league": "FA Cup",
-    "position": "Arquero",
-    "nationality": "England"
-  },
-  {
     "id": "fd-204286",
     "name": "James Bree",
     "team": "Southampton",
     "league": "FA Cup",
     "position": "Defensor",
+    "nationality": "England"
+  },
+  {
+    "id": "fd-163111",
+    "name": "James Ward-Prowse",
+    "team": "Southampton",
+    "league": "FA Cup",
+    "position": "Mediocampista",
     "nationality": "England"
   },
   {
@@ -49480,24 +50616,16 @@
     "nationality": "England"
   },
   {
-    "id": "fd-355359",
-    "name": "Jay Robinson",
+    "id": "fd-365718",
+    "name": "Joachim Sanda",
     "team": "Southampton",
     "league": "FA Cup",
-    "position": "Delantero",
-    "nationality": "England"
+    "position": "Defensor",
+    "nationality": "France"
   },
   {
-    "id": "fd-390476",
-    "name": "Joseph O'Brien-Whitmarsh",
-    "team": "Southampton",
-    "league": "FA Cup",
-    "position": "Mediocampista",
-    "nationality": ""
-  },
-  {
-    "id": "fd-354014",
-    "name": "Joshua Quarshie",
+    "id": "fd-274893",
+    "name": "Keven Schlotterbeck",
     "team": "Southampton",
     "league": "FA Cup",
     "position": "Defensor",
@@ -49520,6 +50648,14 @@
     "nationality": "Brazil"
   },
   {
+    "id": "fd-296615",
+    "name": "Lewis Dobbin",
+    "team": "Southampton",
+    "league": "FA Cup",
+    "position": "Delantero",
+    "nationality": "England"
+  },
+  {
     "id": "fd-249172",
     "name": "Mads Roerslev",
     "team": "Southampton",
@@ -49528,12 +50664,12 @@
     "nationality": "Denmark"
   },
   {
-    "id": "fd-408883",
-    "name": "Moses Sesay",
+    "id": "fd-5338203",
+    "name": "Max Little",
     "team": "Southampton",
     "league": "FA Cup",
     "position": "Mediocampista",
-    "nationality": "England"
+    "nationality": ""
   },
   {
     "id": "fd-277005",
@@ -49544,28 +50680,28 @@
     "nationality": "England"
   },
   {
-    "id": "fd-413601",
-    "name": "Nicholas Oyekunle",
+    "id": "fd-5339361",
+    "name": "Nathanael Joshua Asiimwe Boot",
+    "team": "Southampton",
+    "league": "FA Cup",
+    "position": "Defensor",
+    "nationality": ""
+  },
+  {
+    "id": "fd-408997",
+    "name": "Princewill Ehibhatiomhan",
     "team": "Southampton",
     "league": "FA Cup",
     "position": "Delantero",
     "nationality": "England"
   },
   {
-    "id": "fd-141271",
-    "name": "Oriol Romeu",
+    "id": "fd-390477",
+    "name": "Romeo Akachukwu",
     "team": "Southampton",
     "league": "FA Cup",
     "position": "Mediocampista",
-    "nationality": "Spain"
-  },
-  {
-    "id": "fd-251936",
-    "name": "Ross Stewart",
-    "team": "Southampton",
-    "league": "FA Cup",
-    "position": "Delantero",
-    "nationality": "Scotland"
+    "nationality": ""
   },
   {
     "id": "fd-251399",
@@ -49584,51 +50720,11 @@
     "nationality": "England"
   },
   {
-    "id": "fd-376051",
-    "name": "Samuel Tabares",
-    "team": "Southampton",
-    "league": "FA Cup",
-    "position": "Defensor",
-    "nationality": "England"
-  },
-  {
-    "id": "fd-324164",
-    "name": "Shea Charles",
-    "team": "Southampton",
-    "league": "FA Cup",
-    "position": "Mediocampista",
-    "nationality": "Northern Ireland"
-  },
-  {
-    "id": "fd-418978",
-    "name": "Sufianu Sillah Dibaga",
-    "team": "Southampton",
-    "league": "FA Cup",
-    "position": "Delantero",
-    "nationality": "Spain"
-  },
-  {
-    "id": "fd-281121",
-    "name": "Taylor Harwood-Bellis",
-    "team": "Southampton",
-    "league": "FA Cup",
-    "position": "Defensor",
-    "nationality": "England"
-  },
-  {
     "id": "fd-308560",
     "name": "Tom Fellows",
     "team": "Southampton",
     "league": "FA Cup",
     "position": "Mediocampista",
-    "nationality": "England"
-  },
-  {
-    "id": "fd-355357",
-    "name": "Tommy Dobson-Ventura",
-    "team": "Southampton",
-    "league": "FA Cup",
-    "position": "Defensor",
     "nationality": "England"
   },
   {
@@ -49638,6 +50734,14 @@
     "league": "FA Cup",
     "position": "Defensor",
     "nationality": "Brazil"
+  },
+  {
+    "id": "fd-348303",
+    "name": "Zach Abbott",
+    "team": "Southampton",
+    "league": "FA Cup",
+    "position": "Defensor",
+    "nationality": "England"
   },
   {
     "id": "fd-306895",
@@ -49845,6 +50949,14 @@
     "team": "Sparta Prague",
     "league": "Europa League",
     "position": "Defensor",
+    "nationality": "Czechia"
+  },
+  {
+    "id": "fd-403577",
+    "name": "Pedro Rodriguez",
+    "team": "Sparta Prague",
+    "league": "Europa League",
+    "position": "Arquero",
     "nationality": "Czechia"
   },
   {
@@ -50094,14 +51206,6 @@
     "league": "Champions League",
     "position": "Delantero",
     "nationality": "Australia"
-  },
-  {
-    "id": "fd-124204",
-    "name": "Nuno Santos",
-    "team": "Sporting Clube de Portugal",
-    "league": "Champions League",
-    "position": "Defensor",
-    "nationality": "Portugal"
   },
   {
     "id": "fd-3124013",
@@ -50713,10 +51817,10 @@
   },
   {
     "id": "fd-283952",
-    "name": "Dávid Németh",
+    "name": "David Nemeth",
     "team": "St. Pauli",
     "league": "DFB-Pokal",
-    "position": "Delantero",
+    "position": "Defensor",
     "nationality": "Austria"
   },
   {
@@ -51688,6 +52792,22 @@
     "nationality": "Republic of Ireland"
   },
   {
+    "id": "fd-3111011",
+    "name": "Archie Lightfoot",
+    "team": "Sunderland",
+    "league": "Premier League",
+    "position": "Defensor",
+    "nationality": ""
+  },
+  {
+    "id": "fd-3111012",
+    "name": "Ben Kindon",
+    "team": "Sunderland",
+    "league": "Premier League",
+    "position": "Defensor",
+    "nationality": ""
+  },
+  {
     "id": "fd-282229",
     "name": "Brian Brobbey",
     "team": "Sunderland",
@@ -51796,8 +52916,8 @@
     "name": "Juan Angulo",
     "team": "Sunderland",
     "league": "Premier League",
-    "position": "Delantero",
-    "nationality": "Ecuador"
+    "position": "Defensor",
+    "nationality": "Colombia"
   },
   {
     "id": "fd-410687",
@@ -51828,8 +52948,8 @@
     "name": "Malick Fofana",
     "team": "Sunderland",
     "league": "Premier League",
-    "position": "Delantero",
-    "nationality": "Belgium"
+    "position": "Defensor",
+    "nationality": "Japan"
   },
   {
     "id": "fd-307800",
@@ -52817,11 +53937,11 @@
   },
   {
     "id": "fd-305610",
-    "name": "Nico Mai",
+    "name": "Nico Maier",
     "team": "Thun",
     "league": "Conference League",
-    "position": "Defensor",
-    "nationality": "Germany"
+    "position": "Mediocampista",
+    "nationality": "Switzerland"
   },
   {
     "id": "fd-214527",
@@ -52878,6 +53998,14 @@
     "league": "Conference League",
     "position": "Delantero",
     "nationality": "Italy"
+  },
+  {
+    "id": "fd-5338279",
+    "name": "Sarjon Fetaj",
+    "team": "Thun",
+    "league": "Conference League",
+    "position": "Mediocampista",
+    "nationality": ""
   },
   {
     "id": "fd-3100692",
@@ -53152,6 +54280,14 @@
     "nationality": "Equatorial Guinea"
   },
   {
+    "id": "fd-363899",
+    "name": "Senan Mullen",
+    "team": "Torino",
+    "league": "Serie A",
+    "position": "Defensor",
+    "nationality": ""
+  },
+  {
     "id": "fd-277865",
     "name": "Zakaria Aboukhlal",
     "team": "Torino",
@@ -53360,14 +54496,6 @@
     "nationality": "Cuba"
   },
   {
-    "id": "fd-387948",
-    "name": "José Breno",
-    "team": "Torreense",
-    "league": "Europa League",
-    "position": "Mediocampista",
-    "nationality": "Brazil"
-  },
-  {
     "id": "fd-332014",
     "name": "Juan María Alcedo",
     "team": "Torreense",
@@ -53454,6 +54582,14 @@
     "league": "Europa League",
     "position": "Mediocampista",
     "nationality": "Germany"
+  },
+  {
+    "id": "fd-5339436",
+    "name": "Nuno Miguel Teixeira Semedo",
+    "team": "Torreense",
+    "league": "Europa League",
+    "position": "Delantero",
+    "nationality": ""
   },
   {
     "id": "fd-397852",
@@ -53592,6 +54728,14 @@
     "nationality": "England"
   },
   {
+    "id": "fd-328042",
+    "name": "Jacob Knightbridge",
+    "team": "Tottenham",
+    "league": "Premier League",
+    "position": "Arquero",
+    "nationality": "England"
+  },
+  {
     "id": "fd-194450",
     "name": "James Maddison",
     "team": "Tottenham",
@@ -53702,14 +54846,6 @@
     "league": "Premier League",
     "position": "Defensor",
     "nationality": "Spain"
-  },
-  {
-    "id": "fd-156799",
-    "name": "Richarlison",
-    "team": "Tottenham",
-    "league": "Premier League",
-    "position": "Delantero",
-    "nationality": "Brazil"
   },
   {
     "id": "fd-215772",
@@ -53856,14 +54992,6 @@
     "nationality": "Türkiye"
   },
   {
-    "id": "fd-5333372",
-    "name": "Emir Aslan",
-    "team": "Trabzonspor",
-    "league": "Conference League",
-    "position": "Delantero",
-    "nationality": ""
-  },
-  {
     "id": "fd-305542",
     "name": "Ernest Muçi",
     "team": "Trabzonspor",
@@ -53896,14 +55024,6 @@
     "nationality": "Brazil"
   },
   {
-    "id": "fd-3143992",
-    "name": "Ferhat Yağız Usta",
-    "team": "Trabzonspor",
-    "league": "Conference League",
-    "position": "Defensor",
-    "nationality": ""
-  },
-  {
     "id": "fd-364585",
     "name": "Franculino Djú",
     "team": "Trabzonspor",
@@ -53914,14 +55034,6 @@
   {
     "id": "fd-5325770",
     "name": "Hakan Yılmaz",
-    "team": "Trabzonspor",
-    "league": "Conference League",
-    "position": "Delantero",
-    "nationality": ""
-  },
-  {
-    "id": "fd-5333370",
-    "name": "Mehmet Ali Şaşmaz",
     "team": "Trabzonspor",
     "league": "Conference League",
     "position": "Delantero",
@@ -53958,14 +55070,6 @@
     "league": "Conference League",
     "position": "Delantero",
     "nationality": "Egypt"
-  },
-  {
-    "id": "fd-5333371",
-    "name": "Mümin Barış Nazlı",
-    "team": "Trabzonspor",
-    "league": "Conference League",
-    "position": "Delantero",
-    "nationality": ""
   },
   {
     "id": "fd-3143989",
@@ -54038,6 +55142,14 @@
     "league": "Conference League",
     "position": "Delantero",
     "nationality": "Nigeria"
+  },
+  {
+    "id": "fd-156799",
+    "name": "Richarlison",
+    "team": "Trabzonspor",
+    "league": "Conference League",
+    "position": "Delantero",
+    "nationality": "Brazil"
   },
   {
     "id": "fd-208789",
@@ -54456,6 +55568,14 @@
     "nationality": "Germany"
   },
   {
+    "id": "fd-398807",
+    "name": "Leon Herdes",
+    "team": "TSV Eintracht Braunschweig",
+    "league": "DFB-Pokal",
+    "position": "Arquero",
+    "nationality": "Germany"
+  },
+  {
     "id": "fd-268127",
     "name": "Lino Tempelmann",
     "team": "TSV Eintracht Braunschweig",
@@ -54470,6 +55590,14 @@
     "league": "DFB-Pokal",
     "position": "Defensor",
     "nationality": "Germany"
+  },
+  {
+    "id": "fd-5338398",
+    "name": "Mavin Awuah",
+    "team": "TSV Eintracht Braunschweig",
+    "league": "DFB-Pokal",
+    "position": "Delantero",
+    "nationality": ""
   },
   {
     "id": "fd-386433",
@@ -54536,14 +55664,6 @@
     "nationality": "Germany"
   },
   {
-    "id": "fd-306382",
-    "name": "Sanoussy Ba",
-    "team": "TSV Eintracht Braunschweig",
-    "league": "DFB-Pokal",
-    "position": "Defensor",
-    "nationality": "Germany"
-  },
-  {
     "id": "fd-346632",
     "name": "Sidi Sané",
     "team": "TSV Eintracht Braunschweig",
@@ -54597,6 +55717,14 @@
     "team": "Twente",
     "league": "Conference League",
     "position": "Mediocampista",
+    "nationality": "Netherlands"
+  },
+  {
+    "id": "fd-415042",
+    "name": "Bjorn Titulaer",
+    "team": "Twente",
+    "league": "Conference League",
+    "position": "Defensor",
     "nationality": "Netherlands"
   },
   {
@@ -54774,6 +55902,14 @@
     "league": "Conference League",
     "position": "Defensor",
     "nationality": "Israel"
+  },
+  {
+    "id": "fd-265872",
+    "name": "Taylor Booth",
+    "team": "Twente",
+    "league": "Conference League",
+    "position": "Delantero",
+    "nationality": "USA"
   },
   {
     "id": "fd-277315",
@@ -55049,10 +56185,10 @@
   },
   {
     "id": "fd-341441",
-    "name": "Andrej Ilić",
+    "name": "Andrej Ilic",
     "team": "Union Berlin",
     "league": "Bundesliga",
-    "position": "Mediocampista",
+    "position": "Delantero",
     "nationality": "Serbia"
   },
   {
@@ -55532,7 +56668,7 @@
     "name": "Alexandru Maxim",
     "team": "Universitatea Craiova",
     "league": "Conference League",
-    "position": "Mediocampista",
+    "position": "Arquero",
     "nationality": "Romania"
   },
   {
@@ -55574,6 +56710,14 @@
     "league": "Conference League",
     "position": "Delantero",
     "nationality": "Romania"
+  },
+  {
+    "id": "fd-5338609",
+    "name": "Gabriel-Daniel Motîntău-Moia",
+    "team": "Universitatea Craiova",
+    "league": "Conference League",
+    "position": "Mediocampista",
+    "nationality": ""
   },
   {
     "id": "fd-276672",
@@ -55645,6 +56789,14 @@
     "team": "Universitatea Craiova",
     "league": "Conference League",
     "position": "Defensor",
+    "nationality": "Ukraine"
+  },
+  {
+    "id": "fd-322537",
+    "name": "Pavlo Isenko",
+    "team": "Universitatea Craiova",
+    "league": "Conference League",
+    "position": "Arquero",
     "nationality": "Ukraine"
   },
   {
@@ -56072,6 +57224,14 @@
     "nationality": "Spain"
   },
   {
+    "id": "fd-3136427",
+    "name": "Hugo Guijarro Parreño",
+    "team": "Valencia",
+    "league": "LaLiga",
+    "position": "Mediocampista",
+    "nationality": ""
+  },
+  {
     "id": "fd-388076",
     "name": "Iker Córdoba",
     "team": "Valencia",
@@ -56089,11 +57249,11 @@
   },
   {
     "id": "fd-16340",
-    "name": "Javier Guerra",
+    "name": "Javi Guerra",
     "team": "Valencia",
     "league": "LaLiga",
-    "position": "Defensor",
-    "nationality": "Bolivia"
+    "position": "Mediocampista",
+    "nationality": "Spain"
   },
   {
     "id": "fd-189804",
@@ -56292,7 +57452,7 @@
     "name": "Filip Stankovic",
     "team": "Venezia",
     "league": "Serie A",
-    "position": "Arquero",
+    "position": "Defensor",
     "nationality": "Serbia"
   },
   {
@@ -56600,6 +57760,14 @@
     "nationality": "Gambia"
   },
   {
+    "id": "fd-5339435",
+    "name": "Francesco Albertini",
+    "team": "Verona",
+    "league": "Copa Italia",
+    "position": "Defensor",
+    "nationality": ""
+  },
+  {
     "id": "fd-275943",
     "name": "Gabriele Zappa",
     "team": "Verona",
@@ -56758,6 +57926,14 @@
     "league": "Copa Italia",
     "position": "Mediocampista",
     "nationality": "Slovakia"
+  },
+  {
+    "id": "fd-422978",
+    "name": "Tommaso Casagrande",
+    "team": "Verona",
+    "league": "Copa Italia",
+    "position": "Delantero",
+    "nationality": "Italy"
   },
   {
     "id": "fd-3128709",
@@ -57040,11 +58216,11 @@
     "nationality": "Ghana"
   },
   {
-    "id": "fd-357685",
-    "name": "Elias-Geoffrey Bakatukanda",
+    "id": "fd-221671",
+    "name": "Finn Porath",
     "team": "VfL Osnabruck",
     "league": "DFB-Pokal",
-    "position": "Defensor",
+    "position": "Mediocampista",
     "nationality": "Germany"
   },
   {
@@ -57296,6 +58472,22 @@
     "nationality": "Italy"
   },
   {
+    "id": "fd-5338200",
+    "name": "Filippo Poier",
+    "team": "Vicenza",
+    "league": "Copa Italia",
+    "position": "Delantero",
+    "nationality": ""
+  },
+  {
+    "id": "fd-5339429",
+    "name": "Francesco Catino",
+    "team": "Vicenza",
+    "league": "Copa Italia",
+    "position": "Mediocampista",
+    "nationality": ""
+  },
+  {
     "id": "fd-271219",
     "name": "Frank Tsadjout",
     "team": "Vicenza",
@@ -57310,6 +58502,14 @@
     "league": "Copa Italia",
     "position": "Delantero",
     "nationality": "Italy"
+  },
+  {
+    "id": "fd-5336526",
+    "name": "Gianmaria Pizzamiglio",
+    "team": "Vicenza",
+    "league": "Copa Italia",
+    "position": "Arquero",
+    "nationality": ""
   },
   {
     "id": "fd-408745",
@@ -57360,6 +58560,14 @@
     "nationality": "Italy"
   },
   {
+    "id": "fd-5339430",
+    "name": "Mattia Balzan",
+    "team": "Vicenza",
+    "league": "Copa Italia",
+    "position": "Mediocampista",
+    "nationality": ""
+  },
+  {
     "id": "fd-408749",
     "name": "Mattia Basso",
     "team": "Vicenza",
@@ -57406,6 +58614,14 @@
     "league": "Copa Italia",
     "position": "Mediocampista",
     "nationality": "Italy"
+  },
+  {
+    "id": "fd-5339428",
+    "name": "Riccardo Dall'Armellina",
+    "team": "Vicenza",
+    "league": "Copa Italia",
+    "position": "Defensor",
+    "nationality": ""
   },
   {
     "id": "fd-226114",
@@ -57661,6 +58877,14 @@
     "team": "Viking FK",
     "league": "Champions League",
     "position": "Delantero",
+    "nationality": "Norway"
+  },
+  {
+    "id": "fd-361738",
+    "name": "Ola Visted",
+    "team": "Viking FK",
+    "league": "Champions League",
+    "position": "Mediocampista",
     "nationality": "Norway"
   },
   {
@@ -58200,6 +59424,14 @@
     "nationality": "Senegal"
   },
   {
+    "id": "fd-395577",
+    "name": "Albert García",
+    "team": "Villarreal",
+    "league": "LaLiga",
+    "position": "Delantero",
+    "nationality": "Spain"
+  },
+  {
     "id": "fd-307390",
     "name": "Alberto Moleiro",
     "team": "Villarreal",
@@ -58337,7 +59569,7 @@
   },
   {
     "id": "fd-3101324",
-    "name": "Nizar El Jmili Ben Hamou",
+    "name": "Nizar El Jmili",
     "team": "Villarreal",
     "league": "LaLiga",
     "position": "Delantero",
@@ -58500,7 +59732,7 @@
     "name": "Francesco Forte",
     "team": "Virtus Entella",
     "league": "Copa Italia",
-    "position": "Delantero",
+    "position": "Arquero",
     "nationality": "Italy"
   },
   {
@@ -58624,6 +59856,14 @@
     "nationality": ""
   },
   {
+    "id": "fd-3127966",
+    "name": "Mattia Venturini",
+    "team": "Virtus Entella",
+    "league": "Copa Italia",
+    "position": "Delantero",
+    "nationality": ""
+  },
+  {
     "id": "fd-297217",
     "name": "Niccolò Squizzato",
     "team": "Virtus Entella",
@@ -58638,6 +59878,14 @@
     "league": "Copa Italia",
     "position": "Mediocampista",
     "nationality": "Argentina"
+  },
+  {
+    "id": "fd-5326200",
+    "name": "Raul Andrei Matei",
+    "team": "Virtus Entella",
+    "league": "Copa Italia",
+    "position": "Delantero",
+    "nationality": ""
   },
   {
     "id": "fd-3114934",
@@ -59168,19 +60416,11 @@
     "nationality": "Netherlands"
   },
   {
-    "id": "fd-250945",
-    "name": "Aaron Wan-Bissaka",
+    "id": "fd-379707",
+    "name": "Adama Boiro",
     "team": "West Ham",
     "league": "FA Cup",
     "position": "Defensor",
-    "nationality": "Congo DR"
-  },
-  {
-    "id": "fd-220626",
-    "name": "Adama Traoré",
-    "team": "West Ham",
-    "league": "FA Cup",
-    "position": "Delantero",
     "nationality": "Spain"
   },
   {
@@ -59200,36 +60440,36 @@
     "nationality": "France"
   },
   {
-    "id": "fd-231718",
-    "name": "Axel Disasi",
+    "id": "fd-314177",
+    "name": "Arne Engels",
     "team": "West Ham",
     "league": "FA Cup",
-    "position": "Defensor",
-    "nationality": "France"
+    "position": "Mediocampista",
+    "nationality": "Belgium"
   },
   {
-    "id": "fd-138924",
-    "name": "Callum Wilson",
+    "id": "fd-358577",
+    "name": "Divine Mukasa",
     "team": "West Ham",
     "league": "FA Cup",
-    "position": "Delantero",
+    "position": "Mediocampista",
     "nationality": "England"
   },
   {
-    "id": "fd-284792",
-    "name": "Crysencio Summerville",
+    "id": "fd-241627",
+    "name": "Edson Álvarez",
+    "team": "West Ham",
+    "league": "FA Cup",
+    "position": "Mediocampista",
+    "nationality": "Mexico"
+  },
+  {
+    "id": "fd-341309",
+    "name": "Edvin Austbø",
     "team": "West Ham",
     "league": "FA Cup",
     "position": "Delantero",
-    "nationality": "Netherlands"
-  },
-  {
-    "id": "fd-359796",
-    "name": "El Hadji Malick Diouf",
-    "team": "West Ham",
-    "league": "FA Cup",
-    "position": "Defensor",
-    "nationality": "Senegal"
+    "nationality": "Norway"
   },
   {
     "id": "fd-380182",
@@ -59248,14 +60488,6 @@
     "nationality": "England"
   },
   {
-    "id": "fd-310325",
-    "name": "Freddie Potts",
-    "team": "West Ham",
-    "league": "FA Cup",
-    "position": "Mediocampista",
-    "nationality": "England"
-  },
-  {
     "id": "fd-201089",
     "name": "Jarrod Bowen",
     "team": "West Ham",
@@ -59264,12 +60496,20 @@
     "nationality": "England"
   },
   {
-    "id": "fd-277327",
-    "name": "Jean-Clair Todibo",
+    "id": "fd-245562",
+    "name": "Joël Piroe",
+    "team": "West Ham",
+    "league": "FA Cup",
+    "position": "Delantero",
+    "nationality": "Suriname"
+  },
+  {
+    "id": "fd-170597",
+    "name": "Joël Veltman",
     "team": "West Ham",
     "league": "FA Cup",
     "position": "Defensor",
-    "nationality": "France"
+    "nationality": "Netherlands"
   },
   {
     "id": "fd-379137",
@@ -59312,14 +60552,6 @@
     "nationality": "England"
   },
   {
-    "id": "fd-77403",
-    "name": "Lukasz Fabianski",
-    "team": "West Ham",
-    "league": "FA Cup",
-    "position": "Arquero",
-    "nationality": "Poland"
-  },
-  {
     "id": "fd-281564",
     "name": "Mads Hermansen",
     "team": "West Ham",
@@ -59328,12 +60560,12 @@
     "nationality": "Denmark"
   },
   {
-    "id": "fd-346820",
-    "name": "Mateus Fernandes",
+    "id": "fd-257256",
+    "name": "Manor Solomon",
     "team": "West Ham",
     "league": "FA Cup",
-    "position": "Mediocampista",
-    "nationality": "Portugal"
+    "position": "Delantero",
+    "nationality": "Israel"
   },
   {
     "id": "fd-229967",
@@ -59344,12 +60576,28 @@
     "nationality": "England"
   },
   {
+    "id": "fd-187411",
+    "name": "Maxwel Cornet",
+    "team": "West Ham",
+    "league": "FA Cup",
+    "position": "Delantero",
+    "nationality": "Ivory Coast"
+  },
+  {
     "id": "fd-368333",
     "name": "Mohamadou Kanté",
     "team": "West Ham",
     "league": "FA Cup",
     "position": "Mediocampista",
     "nationality": "France"
+  },
+  {
+    "id": "fd-201304",
+    "name": "Morato",
+    "team": "West Ham",
+    "league": "FA Cup",
+    "position": "Defensor",
+    "nationality": "Brazil"
   },
   {
     "id": "fd-350502",
@@ -59409,7 +60657,7 @@
   },
   {
     "id": "fd-355418",
-    "name": "Connor Mcleod",
+    "name": "Connor McLeod",
     "team": "Westfalia Rhynern",
     "league": "DFB-Pokal",
     "position": "Mediocampista",
@@ -59780,7 +61028,7 @@
     "name": "Muhammed Damar",
     "team": "Wolfsburg",
     "league": "DFB-Pokal",
-    "position": "Arquero",
+    "position": "Mediocampista",
     "nationality": "Germany"
   },
   {
@@ -59824,6 +61072,14 @@
     "nationality": "France"
   },
   {
+    "id": "fd-346376",
+    "name": "Tim Oermann",
+    "team": "Wolfsburg",
+    "league": "DFB-Pokal",
+    "position": "Defensor",
+    "nationality": "Germany"
+  },
+  {
     "id": "fd-182424",
     "name": "Timon Wellenreuther",
     "team": "Wolfsburg",
@@ -59864,14 +61120,6 @@
     "nationality": "England"
   },
   {
-    "id": "fd-367668",
-    "name": "Alfie Brooks",
-    "team": "Wolves",
-    "league": "FA Cup",
-    "position": "Arquero",
-    "nationality": "England"
-  },
-  {
     "id": "fd-304216",
     "name": "André",
     "team": "Wolves",
@@ -59880,28 +61128,20 @@
     "nationality": "Brazil"
   },
   {
-    "id": "fd-256773",
-    "name": "Angel Gomes",
+    "id": "fd-169661",
+    "name": "Bertrand Traoré",
+    "team": "Wolves",
+    "league": "FA Cup",
+    "position": "Delantero",
+    "nationality": "Burkina Faso"
+  },
+  {
+    "id": "fd-228563",
+    "name": "Boubacar Traoré",
     "team": "Wolves",
     "league": "FA Cup",
     "position": "Mediocampista",
-    "nationality": "England"
-  },
-  {
-    "id": "fd-143007",
-    "name": "Daniel Bentley",
-    "team": "Wolves",
-    "league": "FA Cup",
-    "position": "Arquero",
-    "nationality": "England"
-  },
-  {
-    "id": "fd-313361",
-    "name": "David Møller Wolfe",
-    "team": "Wolves",
-    "league": "FA Cup",
-    "position": "Defensor",
-    "nationality": "Norway"
+    "nationality": "Mali"
   },
   {
     "id": "fd-349723",
@@ -59912,12 +61152,20 @@
     "nationality": "Paraguay"
   },
   {
-    "id": "fd-345845",
-    "name": "Ethan Sutherland",
+    "id": "fd-395625",
+    "name": "Fernando López",
+    "team": "Wolves",
+    "league": "FA Cup",
+    "position": "Mediocampista",
+    "nationality": "Spain"
+  },
+  {
+    "id": "fd-250888",
+    "name": "Ghislain Konan",
     "team": "Wolves",
     "league": "FA Cup",
     "position": "Defensor",
-    "nationality": "Scotland"
+    "nationality": "Ivory Coast"
   },
   {
     "id": "fd-189777",
@@ -59926,14 +61174,6 @@
     "league": "FA Cup",
     "position": "Defensor",
     "nationality": "Spain"
-  },
-  {
-    "id": "fd-237224",
-    "name": "Hwang Hee-Chan",
-    "team": "Wolves",
-    "league": "FA Cup",
-    "position": "Delantero",
-    "nationality": "South Korea"
   },
   {
     "id": "fd-312186",
@@ -59960,12 +61200,28 @@
     "nationality": "England"
   },
   {
-    "id": "fd-301524",
-    "name": "João Gomes",
+    "id": "fd-274284",
+    "name": "João Virgínia",
+    "team": "Wolves",
+    "league": "FA Cup",
+    "position": "Arquero",
+    "nationality": "Portugal"
+  },
+  {
+    "id": "fd-42359",
+    "name": "John Ruddy",
+    "team": "Wolves",
+    "league": "FA Cup",
+    "position": "Arquero",
+    "nationality": "England"
+  },
+  {
+    "id": "fd-97867",
+    "name": "Jordan James",
     "team": "Wolves",
     "league": "FA Cup",
     "position": "Mediocampista",
-    "nationality": "Brazil"
+    "nationality": "Wales"
   },
   {
     "id": "fd-181278",
@@ -59984,6 +61240,14 @@
     "nationality": "Northern Ireland"
   },
   {
+    "id": "fd-143637",
+    "name": "Kieran Trippier",
+    "team": "Wolves",
+    "league": "FA Cup",
+    "position": "Defensor",
+    "nationality": "England"
+  },
+  {
     "id": "fd-151714",
     "name": "Ladislav Krejcí",
     "team": "Wolves",
@@ -60000,6 +61264,14 @@
     "nationality": "England"
   },
   {
+    "id": "fd-266096",
+    "name": "Marshall Munetsi",
+    "team": "Wolves",
+    "league": "FA Cup",
+    "position": "Mediocampista",
+    "nationality": "Zimbabwe"
+  },
+  {
     "id": "fd-380196",
     "name": "Mateus Mané",
     "team": "Wolves",
@@ -60008,20 +61280,28 @@
     "nationality": "Portugal"
   },
   {
-    "id": "fd-43575",
-    "name": "Matt Doherty",
+    "id": "fd-319987",
+    "name": "Nasser Djiga",
     "team": "Wolves",
     "league": "FA Cup",
     "position": "Defensor",
-    "nationality": "Republic of Ireland"
+    "nationality": "Burkina Faso"
   },
   {
-    "id": "fd-376489",
-    "name": "Pedro Lima",
+    "id": "fd-305692",
+    "name": "Rafiki Said",
     "team": "Wolves",
     "league": "FA Cup",
-    "position": "Defensor",
-    "nationality": "Brazil"
+    "position": "Delantero",
+    "nationality": ""
+  },
+  {
+    "id": "fd-167060",
+    "name": "Raúl Jiménez",
+    "team": "Wolves",
+    "league": "FA Cup",
+    "position": "Delantero",
+    "nationality": "Mexico"
   },
   {
     "id": "fd-308456",
@@ -60040,28 +61320,20 @@
     "nationality": "England"
   },
   {
-    "id": "fd-162338",
-    "name": "Sam Johnstone",
-    "team": "Wolves",
-    "league": "FA Cup",
-    "position": "Arquero",
-    "nationality": "England"
-  },
-  {
-    "id": "fd-241225",
-    "name": "Santiago Bueno",
-    "team": "Wolves",
-    "league": "FA Cup",
-    "position": "Defensor",
-    "nationality": "Uruguay"
-  },
-  {
-    "id": "fd-305372",
-    "name": "Tolu Arokodare",
+    "id": "fd-358245",
+    "name": "Sean Neave",
     "team": "Wolves",
     "league": "FA Cup",
     "position": "Delantero",
-    "nationality": "Nigeria"
+    "nationality": "England"
+  },
+  {
+    "id": "fd-298938",
+    "name": "Tawanda Chirewa",
+    "team": "Wolves",
+    "league": "FA Cup",
+    "position": "Delantero",
+    "nationality": "Zimbabwe"
   },
   {
     "id": "fd-355915",
@@ -60069,6 +61341,14 @@
     "team": "Wolves",
     "league": "FA Cup",
     "position": "Delantero",
+    "nationality": "England"
+  },
+  {
+    "id": "fd-284641",
+    "name": "Tommy Doyle",
+    "team": "Wolves",
+    "league": "FA Cup",
+    "position": "Mediocampista",
     "nationality": "England"
   },
   {
