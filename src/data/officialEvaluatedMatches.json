@@ -30611,5 +30611,94 @@
       }
     ],
     "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000089e47",
+    "espn_id": "401882750",
+    "home_team": "Rayo Vallecano",
+    "away_team": "Atlético Madrid",
+    "match_date": "2027-01-02T13:00Z",
+    "league": "LaLiga",
+    "result_home": 1,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Julián Álvarez",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Álvaro García",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Giuliano Simeone",
+        "goals": 1,
+        "team": "away"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088e5a",
+    "espn_id": "401878728",
+    "home_team": "Brighton",
+    "away_team": "Manchester United",
+    "match_date": "2027-01-02T12:30Z",
+    "league": "Premier League",
+    "result_home": 4,
+    "result_away": 2,
+    "scorers": [
+      {
+        "player_name": "Maxim De Cuyper",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Jack Hinshelwood",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Bryan Mbeumo",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Diego Gómez",
+        "goals": 1,
+        "team": "home"
+      },
+      {
+        "player_name": "Pascal Gross",
+        "goals": 1,
+        "team": "home"
+      }
+    ],
+    "completed": true
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000088589",
+    "espn_id": "401875057",
+    "home_team": "Cagliari",
+    "away_team": "Genoa",
+    "match_date": "2027-01-02T11:30Z",
+    "league": "Serie A",
+    "result_home": 2,
+    "result_away": 1,
+    "scorers": [
+      {
+        "player_name": "Djibril Sow",
+        "goals": 1,
+        "team": "away"
+      },
+      {
+        "player_name": "Alessandro Sugamele",
+        "goals": 2,
+        "team": "home"
+      }
+    ],
+    "completed": true
   }
 ]
